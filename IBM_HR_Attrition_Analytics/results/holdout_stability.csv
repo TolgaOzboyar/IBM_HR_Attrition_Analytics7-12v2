@@ -1,0 +1,21 @@
+split_seed,model,recall,roc_auc
+0,Logistic Regression (balanced),0.5957,0.7913
+0,Random Forest (balanced),0.2128,0.7986
+1,Logistic Regression (balanced),0.7872,0.8376
+1,Random Forest (balanced),0.3404,0.8372
+2,Logistic Regression (balanced),0.6809,0.8116
+2,Random Forest (balanced),0.3191,0.7824
+3,Logistic Regression (balanced),0.7234,0.7951
+3,Random Forest (balanced),0.2766,0.7643
+4,Logistic Regression (balanced),0.766,0.8427
+4,Random Forest (balanced),0.4894,0.8148
+5,Logistic Regression (balanced),0.7021,0.7794
+5,Random Forest (balanced),0.2979,0.789
+6,Logistic Regression (balanced),0.7872,0.857
+6,Random Forest (balanced),0.4255,0.8393
+7,Logistic Regression (balanced),0.7872,0.8505
+7,Random Forest (balanced),0.3617,0.8319
+8,Logistic Regression (balanced),0.6809,0.7951
+8,Random Forest (balanced),0.2766,0.7557
+9,Logistic Regression (balanced),0.7447,0.8334
+9,Random Forest (balanced),0.2766,0.7419

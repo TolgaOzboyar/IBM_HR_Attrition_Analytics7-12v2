@@ -1,0 +1,1471 @@
+EmployeeNumber,Department,JobRole,OverTime,AttritionFlag,RiskScore,RiskBand
+478,Sales,Sales Representative,Yes,1,0.997,High
+622,Research & Development,Laboratory Technician,Yes,1,0.9955,High
+1494,Research & Development,Laboratory Technician,Yes,1,0.9935,High
+590,Human Resources,Human Resources,Yes,1,0.9868,High
+1487,Sales,Sales Executive,No,1,0.9864,High
+1108,Research & Development,Research Scientist,Yes,1,0.9861,High
+1273,Sales,Sales Representative,Yes,1,0.9847,High
+1758,Sales,Sales Executive,Yes,1,0.9807,High
+614,Sales,Sales Representative,Yes,1,0.9796,High
+554,Sales,Sales Representative,Yes,1,0.9772,High
+1716,Sales,Sales Executive,No,1,0.9763,High
+1649,Research & Development,Laboratory Technician,Yes,1,0.9739,High
+19,Research & Development,Laboratory Technician,Yes,1,0.9733,High
+1928,Sales,Sales Representative,No,1,0.9728,High
+1767,Research & Development,Research Scientist,Yes,1,0.9726,High
+1968,Sales,Sales Executive,Yes,1,0.9708,High
+1279,Research & Development,Laboratory Technician,No,1,0.9695,High
+1167,Sales,Sales Executive,Yes,1,0.9691,High
+167,Sales,Sales Representative,Yes,1,0.9683,High
+1862,Sales,Sales Executive,Yes,1,0.9673,High
+1539,Research & Development,Research Director,Yes,0,0.9657,High
+783,Sales,Sales Representative,No,0,0.9643,High
+514,Research & Development,Research Scientist,Yes,1,0.9641,High
+911,Research & Development,Laboratory Technician,Yes,1,0.962,High
+1624,Sales,Sales Representative,Yes,1,0.9617,High
+2021,Sales,Sales Representative,Yes,0,0.9597,High
+959,Sales,Sales Representative,Yes,1,0.959,High
+33,Research & Development,Research Scientist,Yes,1,0.9572,High
+960,Research & Development,Laboratory Technician,No,1,0.9566,High
+1464,Research & Development,Laboratory Technician,Yes,1,0.955,High
+1439,Sales,Sales Representative,No,1,0.9547,High
+55,Research & Development,Laboratory Technician,No,1,0.9505,High
+702,Research & Development,Research Scientist,Yes,1,0.9494,High
+235,Sales,Sales Representative,No,1,0.9482,High
+952,Sales,Sales Representative,Yes,1,0.9474,High
+1944,Human Resources,Human Resources,No,1,0.945,High
+1961,Sales,Sales Representative,No,0,0.9424,High
+47,Sales,Sales Representative,Yes,1,0.9408,High
+424,Human Resources,Human Resources,No,0,0.9387,High
+1053,Research & Development,Research Scientist,Yes,1,0.9384,High
+1318,Sales,Sales Executive,Yes,1,0.9379,High
+2023,Sales,Sales Representative,No,1,0.9346,High
+390,Research & Development,Healthcare Representative,Yes,0,0.9343,High
+1975,Sales,Sales Executive,No,0,0.9338,High
+1844,Human Resources,Human Resources,Yes,1,0.933,High
+65,Research & Development,Laboratory Technician,Yes,1,0.9328,High
+2053,Research & Development,Laboratory Technician,Yes,0,0.9327,High
+299,Sales,Sales Executive,No,1,0.928,High
+1504,Research & Development,Laboratory Technician,No,1,0.928,High
+175,Sales,Sales Executive,Yes,1,0.9277,High
+1319,Sales,Sales Executive,Yes,1,0.9202,High
+401,Sales,Sales Executive,Yes,1,0.9196,High
+1646,Research & Development,Research Scientist,Yes,0,0.9176,High
+970,Sales,Sales Executive,No,1,0.9147,High
+593,Research & Development,Laboratory Technician,No,1,0.9125,High
+669,Sales,Sales Representative,No,0,0.9119,High
+147,Research & Development,Laboratory Technician,Yes,1,0.9113,High
+1019,Research & Development,Laboratory Technician,No,0,0.9111,High
+261,Research & Development,Manufacturing Director,Yes,1,0.9108,High
+1780,Sales,Sales Representative,No,1,0.91,High
+1004,Research & Development,Research Scientist,Yes,1,0.91,High
+1,Sales,Sales Executive,Yes,1,0.9064,High
+1420,Research & Development,Laboratory Technician,No,1,0.9052,High
+485,Sales,Sales Representative,Yes,1,0.9049,High
+1331,Sales,Sales Representative,Yes,1,0.9038,High
+932,Research & Development,Laboratory Technician,Yes,1,0.9027,High
+1868,Research & Development,Research Scientist,Yes,1,0.9008,High
+1188,Sales,Sales Executive,No,1,0.9,High
+1611,Research & Development,Laboratory Technician,Yes,0,0.8996,High
+723,Sales,Sales Executive,Yes,1,0.8974,High
+796,Sales,Sales Executive,No,1,0.897,High
+1043,Research & Development,Manufacturing Director,Yes,0,0.8953,High
+1016,Research & Development,Research Scientist,Yes,1,0.8948,High
+1001,Research & Development,Laboratory Technician,No,0,0.894,High
+436,Sales,Sales Executive,Yes,0,0.893,High
+163,Sales,Sales Executive,Yes,1,0.8914,High
+832,Research & Development,Laboratory Technician,No,0,0.8894,High
+1496,Research & Development,Manufacturing Director,Yes,0,0.8886,High
+2010,Research & Development,Laboratory Technician,No,0,0.8861,High
+648,Sales,Sales Representative,No,1,0.8847,High
+1157,Sales,Sales Executive,Yes,1,0.8835,High
+137,Research & Development,Laboratory Technician,Yes,1,0.8818,High
+925,Sales,Sales Representative,Yes,0,0.8815,High
+142,Sales,Sales Executive,Yes,1,0.8814,High
+913,Research & Development,Research Scientist,Yes,0,0.8807,High
+1372,Sales,Sales Executive,Yes,1,0.8798,High
+64,Research & Development,Laboratory Technician,Yes,1,0.8791,High
+1878,Research & Development,Research Scientist,Yes,1,0.8784,High
+1198,Research & Development,Laboratory Technician,No,0,0.8781,High
+205,Sales,Sales Representative,Yes,0,0.8773,High
+1427,Sales,Sales Representative,No,1,0.877,High
+746,Sales,Sales Executive,Yes,0,0.877,High
+1077,Sales,Sales Representative,Yes,1,0.8748,High
+732,Sales,Sales Executive,No,0,0.8744,High
+652,Research & Development,Laboratory Technician,No,0,0.8737,High
+269,Research & Development,Laboratory Technician,No,0,0.8733,High
+248,Sales,Sales Representative,Yes,1,0.8731,High
+397,Research & Development,Research Scientist,No,0,0.8718,High
+1489,Sales,Sales Executive,Yes,1,0.8717,High
+1286,Research & Development,Laboratory Technician,Yes,0,0.8712,High
+816,Research & Development,Laboratory Technician,Yes,1,0.8682,High
+1835,Sales,Sales Representative,Yes,0,0.8663,High
+1752,Sales,Sales Representative,No,1,0.8636,High
+1296,Research & Development,Laboratory Technician,Yes,0,0.8633,High
+1307,Research & Development,Manager,Yes,0,0.8607,High
+502,Sales,Sales Executive,Yes,1,0.8583,High
+994,Research & Development,Research Scientist,Yes,1,0.858,High
+1594,Research & Development,Laboratory Technician,Yes,0,0.8578,High
+1604,Research & Development,Laboratory Technician,Yes,1,0.8559,High
+720,Sales,Sales Executive,No,1,0.8557,High
+1180,Research & Development,Research Scientist,Yes,0,0.8554,High
+75,Research & Development,Laboratory Technician,Yes,0,0.8551,High
+394,Research & Development,Laboratory Technician,Yes,1,0.8537,High
+1350,Research & Development,Research Scientist,Yes,0,0.8536,High
+785,Sales,Sales Executive,Yes,1,0.8515,High
+4,Research & Development,Laboratory Technician,Yes,1,0.8513,High
+1522,Research & Development,Research Scientist,No,1,0.8502,High
+454,Research & Development,Laboratory Technician,Yes,1,0.8492,High
+1939,Research & Development,Research Scientist,Yes,1,0.8486,High
+846,Sales,Sales Executive,Yes,0,0.848,High
+1734,Sales,Sales Executive,No,1,0.8454,High
+274,Research & Development,Manufacturing Director,No,0,0.8438,High
+355,Research & Development,Laboratory Technician,No,1,0.8418,High
+1645,Sales,Sales Executive,Yes,1,0.8413,High
+440,Research & Development,Research Scientist,Yes,1,0.8411,High
+2055,Sales,Sales Executive,Yes,1,0.8406,High
+608,Human Resources,Human Resources,Yes,1,0.8405,High
+2003,Research & Development,Laboratory Technician,Yes,0,0.8395,High
+1329,Sales,Sales Executive,No,0,0.8386,High
+1642,Human Resources,Human Resources,Yes,0,0.8338,High
+315,Research & Development,Research Scientist,Yes,1,0.8338,High
+1541,Sales,Sales Representative,Yes,0,0.8332,High
+939,Research & Development,Research Scientist,Yes,0,0.8328,High
+1684,Research & Development,Laboratory Technician,Yes,1,0.8325,High
+281,Research & Development,Laboratory Technician,Yes,0,0.8291,High
+1606,Research & Development,Healthcare Representative,Yes,0,0.8282,High
+396,Research & Development,Research Director,Yes,0,0.8282,High
+113,Sales,Sales Representative,No,0,0.8273,High
+508,Sales,Sales Representative,No,0,0.8254,High
+1173,Research & Development,Laboratory Technician,No,0,0.8246,High
+80,Research & Development,Research Director,Yes,0,0.8229,High
+467,Sales,Sales Representative,No,0,0.8224,High
+475,Sales,Sales Executive,Yes,0,0.8193,High
+904,Sales,Sales Executive,Yes,0,0.8192,High
+233,Research & Development,Research Scientist,Yes,0,0.8172,High
+1148,Research & Development,Laboratory Technician,No,0,0.8166,High
+27,Sales,Sales Representative,No,1,0.815,High
+72,Sales,Sales Executive,Yes,0,0.8123,High
+1379,Sales,Sales Representative,No,1,0.8075,High
+492,Sales,Sales Executive,Yes,1,0.8071,High
+1158,Research & Development,Laboratory Technician,Yes,0,0.804,High
+881,Research & Development,Research Scientist,Yes,1,0.8026,High
+404,Sales,Sales Executive,No,0,0.8019,High
+1797,Sales,Sales Executive,Yes,1,0.8017,High
+1876,Sales,Sales Representative,No,1,0.7998,High
+1017,Research & Development,Laboratory Technician,No,1,0.7998,High
+1556,Sales,Sales Representative,Yes,0,0.799,High
+1605,Research & Development,Research Scientist,Yes,0,0.7985,High
+792,Research & Development,Laboratory Technician,No,0,0.7984,High
+974,Sales,Sales Representative,No,0,0.7964,High
+1680,Sales,Sales Representative,No,0,0.7953,High
+238,Research & Development,Laboratory Technician,No,0,0.7951,High
+331,Research & Development,Laboratory Technician,Yes,1,0.7936,High
+854,Research & Development,Research Scientist,No,0,0.7934,High
+1269,Research & Development,Research Scientist,Yes,0,0.7931,High
+363,Sales,Manager,Yes,0,0.7931,High
+1985,Research & Development,Laboratory Technician,No,0,0.7888,High
+819,Sales,Sales Executive,No,1,0.7854,High
+1311,Research & Development,Laboratory Technician,No,0,0.7838,High
+1551,Research & Development,Laboratory Technician,No,0,0.7823,High
+1248,Research & Development,Research Scientist,Yes,1,0.7803,High
+325,Research & Development,Laboratory Technician,Yes,1,0.7784,High
+773,Research & Development,Research Scientist,Yes,0,0.7784,High
+1421,Research & Development,Healthcare Representative,Yes,1,0.777,High
+1569,Research & Development,Laboratory Technician,Yes,1,0.7768,High
+991,Research & Development,Research Scientist,Yes,1,0.7764,High
+741,Research & Development,Research Scientist,Yes,1,0.7741,High
+1079,Research & Development,Laboratory Technician,No,1,0.7735,High
+1297,Research & Development,Laboratory Technician,No,0,0.7723,High
+1733,Sales,Sales Executive,Yes,1,0.7719,High
+1905,Research & Development,Research Scientist,Yes,1,0.7715,High
+1650,Sales,Sales Executive,No,0,0.7713,High
+1533,Research & Development,Laboratory Technician,No,0,0.771,High
+983,Sales,Sales Executive,Yes,0,0.7704,High
+1458,Research & Development,Laboratory Technician,Yes,1,0.7682,High
+1010,Research & Development,Laboratory Technician,Yes,1,0.7678,High
+1415,Research & Development,Laboratory Technician,No,0,0.766,High
+927,Research & Development,Laboratory Technician,Yes,1,0.7646,High
+1972,Human Resources,Human Resources,Yes,0,0.7645,High
+1402,Research & Development,Research Scientist,Yes,0,0.7636,High
+1396,Sales,Sales Executive,Yes,0,0.7636,High
+1747,Human Resources,Human Resources,No,1,0.7635,High
+1083,Research & Development,Laboratory Technician,No,0,0.7633,High
+566,Human Resources,Human Resources,No,1,0.7616,High
+1801,Sales,Sales Executive,No,0,0.7613,High
+1301,Research & Development,Research Scientist,No,0,0.7609,High
+1720,Research & Development,Research Scientist,No,0,0.7582,High
+161,Research & Development,Research Scientist,Yes,1,0.758,High
+666,Sales,Sales Representative,Yes,0,0.7575,High
+1960,Research & Development,Laboratory Technician,No,1,0.7573,High
+1998,Research & Development,Research Scientist,Yes,0,0.757,High
+466,Research & Development,Manufacturing Director,Yes,0,0.7553,High
+1237,Research & Development,Manufacturing Director,Yes,0,0.7551,High
+803,Research & Development,Manufacturing Director,Yes,0,0.7543,High
+1100,Sales,Sales Executive,Yes,1,0.7528,High
+1486,Sales,Sales Representative,No,1,0.7521,High
+1535,Sales,Sales Executive,Yes,0,0.7511,High
+1036,Sales,Sales Executive,Yes,0,0.7492,High
+1281,Sales,Sales Executive,Yes,0,0.7481,High
+1893,Research & Development,Research Scientist,Yes,0,0.7462,High
+214,Research & Development,Research Scientist,Yes,0,0.746,High
+1049,Human Resources,Human Resources,No,0,0.7456,High
+585,Sales,Sales Representative,No,0,0.7455,High
+362,Research & Development,Laboratory Technician,No,0,0.7455,High
+1405,Research & Development,Research Scientist,Yes,1,0.7445,High
+190,Research & Development,Laboratory Technician,No,1,0.7443,High
+1425,Sales,Sales Executive,Yes,0,0.7438,High
+1853,Sales,Sales Executive,No,0,0.7396,High
+282,Research & Development,Healthcare Representative,Yes,1,0.7393,High
+896,Sales,Sales Representative,Yes,1,0.739,High
+879,Sales,Sales Executive,Yes,0,0.7389,High
+1950,Sales,Sales Executive,No,0,0.7382,High
+1299,Research & Development,Laboratory Technician,Yes,1,0.7375,High
+1549,Research & Development,Laboratory Technician,Yes,0,0.7351,High
+885,Sales,Sales Executive,No,0,0.7334,High
+1377,Research & Development,Laboratory Technician,No,0,0.7328,High
+1111,Research & Development,Laboratory Technician,No,1,0.7323,High
+1258,Research & Development,Laboratory Technician,No,0,0.7313,High
+1735,Research & Development,Laboratory Technician,No,0,0.7289,High
+1933,Sales,Sales Executive,Yes,1,0.7282,High
+2020,Research & Development,Research Scientist,Yes,0,0.7241,High
+1614,Research & Development,Manufacturing Director,Yes,0,0.7221,High
+1244,Research & Development,Research Scientist,Yes,0,0.7218,High
+1704,Research & Development,Research Scientist,Yes,0,0.7212,High
+1916,Research & Development,Laboratory Technician,No,0,0.7205,High
+1107,Research & Development,Laboratory Technician,No,1,0.7193,High
+1202,Research & Development,Research Scientist,Yes,0,0.7176,High
+1419,Human Resources,Human Resources,No,0,0.7173,High
+1827,Research & Development,Manufacturing Director,Yes,0,0.7173,High
+875,Research & Development,Research Scientist,Yes,0,0.7163,High
+527,Sales,Sales Executive,Yes,0,0.716,High
+1371,Sales,Sales Executive,No,0,0.7139,High
+2013,Sales,Sales Representative,No,0,0.7134,High
+1694,Research & Development,Research Scientist,No,0,0.711,High
+1037,Sales,Sales Executive,No,1,0.711,High
+647,Research & Development,Laboratory Technician,Yes,1,0.7108,High
+444,Research & Development,Manager,No,0,0.7106,High
+1669,Sales,Sales Executive,Yes,0,0.7103,High
+1275,Research & Development,Research Scientist,Yes,0,0.7102,High
+1967,Sales,Sales Executive,Yes,1,0.71,High
+434,Research & Development,Research Scientist,Yes,0,0.7084,High
+45,Research & Development,Research Scientist,Yes,1,0.708,High
+1547,Research & Development,Healthcare Representative,Yes,0,0.7077,High
+944,Research & Development,Laboratory Technician,No,0,0.7074,High
+120,Sales,Sales Executive,Yes,0,0.7073,High
+411,Sales,Sales Representative,No,0,0.706,High
+1932,Research & Development,Research Scientist,Yes,0,0.706,High
+1568,Sales,Sales Executive,No,0,0.7031,High
+68,Sales,Sales Executive,Yes,0,0.7022,High
+1373,Research & Development,Manufacturing Director,Yes,0,0.7018,High
+364,Research & Development,Laboratory Technician,No,1,0.7013,High
+2054,Research & Development,Research Scientist,No,0,0.7013,High
+392,Research & Development,Laboratory Technician,Yes,1,0.7003,High
+51,Research & Development,Research Scientist,Yes,0,0.6998,High
+1239,Sales,Sales Executive,No,0,0.6997,High
+1380,Sales,Sales Executive,Yes,1,0.695,High
+79,Research & Development,Laboratory Technician,No,0,0.6949,High
+954,Sales,Sales Executive,No,0,0.6915,High
+90,Research & Development,Research Scientist,Yes,1,0.6911,High
+1667,Sales,Sales Executive,Yes,1,0.6897,High
+1675,Research & Development,Laboratory Technician,No,0,0.6893,High
+744,Research & Development,Laboratory Technician,No,0,0.6893,High
+1784,Sales,Sales Executive,No,0,0.6883,High
+267,Research & Development,Research Scientist,Yes,0,0.6882,High
+1502,Research & Development,Laboratory Technician,No,0,0.6874,High
+329,Sales,Manager,Yes,0,0.6852,High
+1164,Human Resources,Human Resources,No,0,0.6851,High
+1714,Human Resources,Human Resources,No,1,0.6821,High
+1125,Sales,Sales Executive,No,0,0.682,High
+1783,Research & Development,Laboratory Technician,Yes,1,0.6819,High
+403,Research & Development,Research Scientist,Yes,0,0.6805,High
+425,Research & Development,Laboratory Technician,No,0,0.6797,High
+1850,Research & Development,Laboratory Technician,Yes,0,0.6784,High
+1278,Research & Development,Healthcare Representative,Yes,0,0.6734,High
+429,Research & Development,Manager,Yes,0,0.6715,High
+856,Research & Development,Research Scientist,No,0,0.6679,High
+103,Human Resources,Human Resources,Yes,0,0.6675,High
+104,Research & Development,Laboratory Technician,Yes,0,0.6674,High
+382,Sales,Sales Executive,Yes,0,0.6657,High
+1980,Research & Development,Manufacturing Director,Yes,0,0.6613,High
+918,Research & Development,Laboratory Technician,Yes,1,0.6602,High
+359,Research & Development,Laboratory Technician,No,0,0.6598,High
+286,Research & Development,Laboratory Technician,No,0,0.6588,High
+1204,Sales,Manager,No,0,0.6583,High
+738,Sales,Sales Representative,No,0,0.6574,High
+62,Sales,Sales Executive,Yes,0,0.6566,High
+964,Research & Development,Research Scientist,Yes,0,0.6559,High
+900,Sales,Sales Representative,No,0,0.6558,High
+1436,Sales,Sales Executive,No,0,0.6553,High
+829,Human Resources,Human Resources,No,0,0.6552,High
+1740,Sales,Manager,No,0,0.6538,High
+565,Research & Development,Research Scientist,No,1,0.6536,High
+2056,Sales,Sales Executive,No,0,0.6518,High
+1702,Sales,Sales Representative,Yes,1,0.6517,High
+1226,Sales,Sales Representative,No,0,0.6516,High
+243,Research & Development,Laboratory Technician,No,1,0.6516,High
+1465,Research & Development,Manufacturing Director,Yes,0,0.6484,High
+1597,Research & Development,Healthcare Representative,No,0,0.6481,High
+246,Research & Development,Research Scientist,Yes,0,0.6475,High
+525,Research & Development,Laboratory Technician,No,0,0.6456,High
+1387,Sales,Sales Executive,No,0,0.6452,High
+297,Research & Development,Research Scientist,Yes,1,0.645,High
+1908,Sales,Sales Executive,No,0,0.6446,High
+1890,Human Resources,Human Resources,No,0,0.6437,High
+494,Sales,Sales Representative,No,1,0.6436,High
+1098,Human Resources,Human Resources,No,1,0.6421,High
+899,Research & Development,Manufacturing Director,No,0,0.6416,High
+493,Research & Development,Research Scientist,Yes,0,0.6413,High
+1563,Human Resources,Human Resources,No,0,0.6403,High
+1586,Research & Development,Laboratory Technician,Yes,0,0.6382,High
+1880,Sales,Sales Executive,Yes,0,0.6381,High
+1674,Research & Development,Laboratory Technician,Yes,0,0.6379,High
+1131,Research & Development,Research Scientist,Yes,0,0.6357,High
+1787,Sales,Sales Executive,No,0,0.6322,High
+133,Human Resources,Human Resources,Yes,1,0.631,High
+533,Sales,Sales Executive,No,0,0.6299,High
+941,Sales,Sales Representative,No,0,0.6293,High
+1612,Sales,Sales Executive,No,0,0.6278,High
+837,Research & Development,Healthcare Representative,No,0,0.6264,High
+91,Sales,Sales Executive,No,0,0.6258,High
+1997,Research & Development,Manufacturing Director,No,0,0.6256,High
+1435,Research & Development,Laboratory Technician,No,0,0.6256,High
+1409,Research & Development,Laboratory Technician,No,0,0.6246,High
+1150,Research & Development,Manufacturing Director,Yes,0,0.6242,High
+1766,Research & Development,Healthcare Representative,Yes,0,0.6224,High
+1587,Research & Development,Healthcare Representative,Yes,0,0.6203,High
+1577,Research & Development,Research Scientist,No,0,0.6201,High
+665,Human Resources,Human Resources,No,0,0.6188,High
+569,Research & Development,Manager,No,0,0.6183,High
+1210,Research & Development,Research Scientist,No,1,0.6173,High
+1055,Sales,Sales Representative,Yes,0,0.6159,High
+61,Research & Development,Research Scientist,No,0,0.6148,High
+1641,Research & Development,Manufacturing Director,Yes,0,0.6129,High
+1171,Sales,Sales Executive,No,0,0.6119,High
+1576,Research & Development,Research Scientist,No,0,0.6114,High
+556,Research & Development,Laboratory Technician,Yes,0,0.6103,High
+893,Sales,Sales Representative,No,0,0.6101,High
+618,Sales,Sales Executive,No,0,0.61,High
+1613,Sales,Sales Executive,No,0,0.6064,High
+577,Research & Development,Laboratory Technician,No,0,0.6064,High
+752,Research & Development,Research Scientist,Yes,1,0.6043,High
+193,Research & Development,Research Scientist,Yes,0,0.6043,High
+145,Research & Development,Healthcare Representative,No,0,0.6031,High
+1534,Research & Development,Laboratory Technician,No,1,0.6012,High
+1691,Sales,Sales Representative,Yes,1,0.6011,High
+513,Sales,Sales Executive,No,0,0.6011,High
+7,Research & Development,Laboratory Technician,No,0,0.601,High
+169,Research & Development,Laboratory Technician,No,0,0.6009,High
+201,Research & Development,Laboratory Technician,No,0,0.5983,Medium
+799,Research & Development,Manufacturing Director,Yes,0,0.5979,Medium
+1564,Research & Development,Laboratory Technician,No,0,0.5971,Medium
+1052,Research & Development,Laboratory Technician,No,1,0.597,Medium
+453,Sales,Sales Executive,Yes,0,0.5956,Medium
+1092,Research & Development,Healthcare Representative,No,0,0.5952,Medium
+1234,Research & Development,Laboratory Technician,No,0,0.5951,Medium
+343,Research & Development,Healthcare Representative,No,0,0.5946,Medium
+1113,Sales,Sales Executive,Yes,1,0.594,Medium
+2027,Research & Development,Research Scientist,Yes,1,0.5939,Medium
+1833,Sales,Sales Executive,No,0,0.5927,Medium
+1886,Research & Development,Manufacturing Director,Yes,0,0.5899,Medium
+1725,Research & Development,Laboratory Technician,No,0,0.5895,Medium
+1856,Research & Development,Laboratory Technician,No,0,0.5874,Medium
+1657,Sales,Sales Representative,No,0,0.5872,Medium
+510,Research & Development,Research Scientist,No,1,0.5868,Medium
+656,Sales,Sales Executive,Yes,0,0.5863,Medium
+216,Sales,Sales Representative,No,0,0.5847,Medium
+1033,Research & Development,Healthcare Representative,No,1,0.5835,Medium
+645,Sales,Sales Representative,No,0,0.5833,Medium
+1106,Research & Development,Laboratory Technician,Yes,1,0.5831,Medium
+1507,Sales,Sales Executive,No,0,0.5827,Medium
+811,Research & Development,Laboratory Technician,Yes,1,0.5816,Medium
+1639,Sales,Sales Executive,No,1,0.5809,Medium
+2040,Human Resources,Human Resources,Yes,0,0.58,Medium
+1599,Research & Development,Laboratory Technician,No,0,0.5799,Medium
+2064,Research & Development,Manufacturing Director,Yes,0,0.575,Medium
+119,Research & Development,Healthcare Representative,No,0,0.5742,Medium
+1883,Research & Development,Laboratory Technician,No,0,0.5721,Medium
+1640,Research & Development,Research Scientist,No,0,0.57,Medium
+405,Research & Development,Laboratory Technician,No,1,0.5699,Medium
+488,Sales,Sales Executive,No,1,0.5695,Medium
+643,Research & Development,Laboratory Technician,No,0,0.569,Medium
+347,Research & Development,Research Scientist,Yes,0,0.5689,Medium
+663,Research & Development,Laboratory Technician,Yes,0,0.5684,Medium
+1175,Research & Development,Laboratory Technician,Yes,1,0.568,Medium
+41,Research & Development,Laboratory Technician,No,0,0.5674,Medium
+632,Sales,Sales Representative,No,0,0.567,Medium
+455,Research & Development,Laboratory Technician,No,0,0.5653,Medium
+470,Human Resources,Human Resources,Yes,0,0.5646,Medium
+183,Sales,Sales Executive,No,0,0.5637,Medium
+446,Sales,Sales Executive,No,0,0.562,Medium
+1282,Sales,Manager,Yes,0,0.5618,Medium
+10,Research & Development,Laboratory Technician,Yes,0,0.559,Medium
+1132,Research & Development,Laboratory Technician,No,0,0.5581,Medium
+484,Sales,Sales Representative,No,0,0.5568,Medium
+437,Sales,Sales Executive,Yes,0,0.5548,Medium
+2060,Sales,Sales Representative,No,0,0.5526,Medium
+1391,Sales,Sales Executive,No,0,0.5522,Medium
+1066,Sales,Sales Executive,No,0,0.5522,Medium
+889,Sales,Sales Executive,No,0,0.5522,Medium
+1719,Research & Development,Research Director,No,0,0.5514,Medium
+604,Sales,Sales Executive,Yes,0,0.5512,Medium
+1394,Research & Development,Research Scientist,Yes,0,0.5511,Medium
+1203,Research & Development,Research Scientist,Yes,1,0.5506,Medium
+1277,Sales,Manager,Yes,1,0.5505,Medium
+874,Research & Development,Laboratory Technician,Yes,0,0.5484,Medium
+1014,Research & Development,Healthcare Representative,Yes,0,0.5473,Medium
+1310,Research & Development,Research Scientist,No,1,0.5451,Medium
+862,Sales,Sales Executive,Yes,0,0.5437,Medium
+584,Research & Development,Laboratory Technician,No,1,0.543,Medium
+1548,Sales,Sales Executive,No,0,0.5395,Medium
+88,Research & Development,Research Scientist,No,0,0.5373,Medium
+1216,Research & Development,Laboratory Technician,No,0,0.5368,Medium
+1481,Sales,Sales Executive,No,0,0.536,Medium
+85,Research & Development,Manufacturing Director,No,0,0.5345,Medium
+1407,Research & Development,Research Scientist,No,0,0.5314,Medium
+1046,Research & Development,Laboratory Technician,No,0,0.5301,Medium
+729,Sales,Sales Executive,Yes,0,0.5281,Medium
+5,Research & Development,Research Scientist,Yes,0,0.5276,Medium
+1987,Human Resources,Human Resources,No,0,0.5274,Medium
+1760,Research & Development,Laboratory Technician,No,0,0.5269,Medium
+1710,Sales,Sales Representative,No,0,0.5264,Medium
+1292,Research & Development,Research Scientist,Yes,0,0.5246,Medium
+1992,Research & Development,Laboratory Technician,Yes,0,0.5241,Medium
+1537,Research & Development,Research Scientist,No,1,0.524,Medium
+701,Research & Development,Research Scientist,Yes,1,0.5233,Medium
+700,Research & Development,Research Scientist,No,0,0.5223,Medium
+2018,Sales,Sales Executive,Yes,0,0.5211,Medium
+1542,Research & Development,Laboratory Technician,No,0,0.5209,Medium
+1936,Research & Development,Manufacturing Director,No,0,0.5187,Medium
+1154,Research & Development,Research Scientist,Yes,0,0.5177,Medium
+1826,Research & Development,Laboratory Technician,No,0,0.5175,Medium
+24,Research & Development,Research Scientist,Yes,0,0.5171,Medium
+2012,Research & Development,Laboratory Technician,No,0,0.5161,Medium
+587,Research & Development,Healthcare Representative,No,1,0.5151,Medium
+530,Research & Development,Laboratory Technician,No,0,0.5147,Medium
+131,Sales,Sales Executive,No,0,0.514,Medium
+529,Research & Development,Research Scientist,Yes,0,0.5138,Medium
+1438,Research & Development,Research Scientist,No,0,0.5129,Medium
+772,Research & Development,Laboratory Technician,No,0,0.5128,Medium
+1195,Research & Development,Research Scientist,Yes,0,0.5124,Medium
+1048,Sales,Manager,Yes,0,0.5121,Medium
+351,Research & Development,Laboratory Technician,Yes,0,0.5111,Medium
+1403,Sales,Sales Executive,Yes,0,0.5111,Medium
+1870,Research & Development,Research Scientist,No,0,0.5111,Medium
+922,Sales,Sales Representative,No,1,0.5109,Medium
+518,Research & Development,Manufacturing Director,Yes,0,0.5096,Medium
+1724,Research & Development,Manufacturing Director,Yes,0,0.5088,Medium
+423,Research & Development,Research Scientist,Yes,0,0.5072,Medium
+1678,Sales,Sales Executive,Yes,0,0.5067,Medium
+1492,Sales,Sales Representative,No,0,0.5062,Medium
+749,Sales,Sales Representative,No,0,0.5061,Medium
+916,Sales,Sales Executive,No,0,0.5007,Medium
+635,Research & Development,Manufacturing Director,No,0,0.4998,Medium
+2009,Research & Development,Healthcare Representative,Yes,0,0.4992,Medium
+198,Research & Development,Laboratory Technician,No,0,0.4982,Medium
+1915,Sales,Sales Executive,Yes,0,0.4981,Medium
+431,Research & Development,Healthcare Representative,Yes,0,0.4976,Medium
+1981,Research & Development,Healthcare Representative,No,0,0.4958,Medium
+389,Research & Development,Laboratory Technician,Yes,0,0.4951,Medium
+1160,Research & Development,Laboratory Technician,No,1,0.495,Medium
+1480,Research & Development,Laboratory Technician,No,0,0.4941,Medium
+1135,Sales,Sales Representative,No,0,0.4937,Medium
+1633,Research & Development,Manufacturing Director,No,0,0.4924,Medium
+1411,Research & Development,Laboratory Technician,No,0,0.4921,Medium
+1434,Research & Development,Laboratory Technician,No,0,0.4913,Medium
+1818,Human Resources,Human Resources,Yes,1,0.491,Medium
+2038,Research & Development,Research Scientist,No,0,0.491,Medium
+1816,Research & Development,Manufacturing Director,No,0,0.489,Medium
+758,Research & Development,Laboratory Technician,No,0,0.4889,Medium
+763,Research & Development,Research Scientist,Yes,0,0.4888,Medium
+864,Sales,Sales Executive,Yes,0,0.4882,Medium
+511,Research & Development,Research Scientist,No,0,0.485,Medium
+808,Sales,Sales Executive,No,0,0.4834,Medium
+1433,Research & Development,Research Scientist,No,1,0.4825,Medium
+1943,Sales,Sales Executive,Yes,0,0.4817,Medium
+1212,Sales,Sales Executive,No,0,0.4815,Medium
+686,Research & Development,Laboratory Technician,Yes,0,0.4811,Medium
+1882,Sales,Sales Executive,Yes,0,0.4808,Medium
+1362,Sales,Sales Executive,No,0,0.4803,Medium
+433,Research & Development,Research Scientist,No,1,0.4797,Medium
+691,Research & Development,Research Scientist,No,0,0.4782,Medium
+1172,Research & Development,Laboratory Technician,No,0,0.4781,Medium
+124,Research & Development,Healthcare Representative,Yes,0,0.4751,Medium
+662,Research & Development,Research Scientist,No,0,0.4748,Medium
+1753,Research & Development,Healthcare Representative,Yes,0,0.4746,Medium
+549,Research & Development,Manager,No,0,0.4737,Medium
+374,Research & Development,Manager,Yes,0,0.4717,Medium
+1509,Research & Development,Laboratory Technician,No,0,0.4685,Medium
+39,Research & Development,Laboratory Technician,No,0,0.4683,Medium
+1790,Research & Development,Healthcare Representative,Yes,0,0.4681,Medium
+1220,Sales,Sales Executive,No,0,0.4676,Medium
+416,Sales,Sales Executive,No,0,0.4674,Medium
+1659,Research & Development,Laboratory Technician,No,0,0.4673,Medium
+1945,Sales,Sales Executive,No,0,0.4671,Medium
+1042,Research & Development,Laboratory Technician,No,1,0.4666,Medium
+81,Sales,Sales Executive,No,0,0.4666,Medium
+1924,Sales,Sales Executive,No,0,0.4663,Medium
+1101,Research & Development,Research Scientist,No,1,0.466,Medium
+78,Research & Development,Manufacturing Director,Yes,0,0.4659,Medium
+582,Research & Development,Manager,Yes,1,0.4648,Medium
+144,Research & Development,Laboratory Technician,No,0,0.4615,Medium
+16,Research & Development,Research Scientist,No,0,0.4597,Medium
+1736,Research & Development,Manufacturing Director,No,0,0.4595,Medium
+1648,Research & Development,Research Scientist,No,0,0.4595,Medium
+639,Research & Development,Research Scientist,Yes,0,0.4563,Medium
+1126,Research & Development,Manufacturing Director,No,0,0.456,Medium
+538,Research & Development,Laboratory Technician,No,1,0.456,Medium
+1779,Sales,Sales Executive,No,0,0.4554,Medium
+399,Sales,Sales Representative,No,0,0.4553,Medium
+1503,Sales,Sales Executive,Yes,0,0.4541,Medium
+1136,Research & Development,Research Scientist,No,0,0.452,Medium
+591,Research & Development,Laboratory Technician,No,0,0.4506,Medium
+1558,Research & Development,Research Scientist,No,0,0.4503,Medium
+1138,Sales,Sales Executive,No,0,0.4495,Medium
+848,Research & Development,Research Scientist,Yes,1,0.4494,Medium
+1390,Sales,Sales Executive,Yes,0,0.4486,Medium
+1448,Research & Development,Research Scientist,Yes,0,0.4483,Medium
+1836,Sales,Sales Executive,No,0,0.4483,Medium
+1554,Sales,Sales Representative,No,0,0.4462,Medium
+150,Research & Development,Laboratory Technician,No,0,0.446,Medium
+1792,Research & Development,Research Scientist,Yes,1,0.4456,Medium
+1179,Sales,Sales Executive,No,0,0.4449,Medium
+60,Sales,Sales Executive,No,0,0.4445,Medium
+650,Sales,Sales Executive,No,1,0.4445,Medium
+316,Research & Development,Laboratory Technician,No,0,0.4441,Medium
+473,Sales,Manager,No,0,0.4436,Medium
+630,Research & Development,Research Scientist,Yes,0,0.4432,Medium
+934,Research & Development,Laboratory Technician,No,0,0.4386,Medium
+426,Research & Development,Research Scientist,Yes,0,0.4384,Medium
+31,Research & Development,Research Scientist,No,1,0.4384,Medium
+100,Sales,Sales Executive,No,0,0.4382,Medium
+757,Research & Development,Healthcare Representative,No,0,0.4381,Medium
+2049,Research & Development,Healthcare Representative,Yes,0,0.4351,Medium
+910,Human Resources,Human Resources,Yes,0,0.4345,Medium
+1251,Research & Development,Healthcare Representative,Yes,0,0.4338,Medium
+1709,Research & Development,Laboratory Technician,No,0,0.4337,Medium
+1467,Human Resources,Human Resources,No,1,0.4313,Medium
+1609,Research & Development,Research Scientist,No,0,0.4308,Medium
+547,Research & Development,Research Scientist,No,0,0.4304,Medium
+21,Research & Development,Research Scientist,Yes,0,0.4297,Medium
+644,Human Resources,Manager,No,0,0.4286,Medium
+366,Sales,Sales Executive,No,0,0.4285,Medium
+330,Sales,Sales Representative,No,0,0.4272,Medium
+1185,Research & Development,Laboratory Technician,No,0,0.4264,Medium
+15,Research & Development,Laboratory Technician,Yes,0,0.4264,Medium
+600,Sales,Sales Executive,No,0,0.424,Medium
+956,Sales,Sales Executive,No,0,0.4232,Medium
+1070,Sales,Sales Executive,No,0,0.4224,Medium
+321,Human Resources,Human Resources,No,0,0.4219,Medium
+1907,Research & Development,Laboratory Technician,No,1,0.4218,Medium
+1815,Sales,Sales Executive,Yes,0,0.4207,Medium
+1514,Research & Development,Manufacturing Director,No,0,0.4202,Medium
+760,Human Resources,Human Resources,No,0,0.4197,Medium
+1440,Research & Development,Laboratory Technician,No,0,0.4186,Medium
+764,Research & Development,Healthcare Representative,No,0,0.4175,Medium
+684,Sales,Sales Executive,No,1,0.4154,Medium
+805,Sales,Sales Representative,No,0,0.4151,Medium
+716,Research & Development,Laboratory Technician,Yes,0,0.4145,Medium
+328,Research & Development,Laboratory Technician,No,1,0.4137,Medium
+449,Sales,Sales Executive,Yes,0,0.413,Medium
+1583,Sales,Sales Executive,No,0,0.4125,Medium
+1761,Sales,Sales Executive,No,1,0.412,Medium
+1927,Sales,Sales Executive,Yes,0,0.411,Medium
+300,Research & Development,Research Scientist,No,1,0.4105,Medium
+1447,Research & Development,Laboratory Technician,No,0,0.4102,Medium
+445,Sales,Sales Executive,Yes,1,0.4101,Medium
+731,Human Resources,Manager,No,0,0.4065,Medium
+1837,Research & Development,Research Director,Yes,0,0.4059,Medium
+1399,Sales,Sales Executive,No,0,0.4057,Medium
+601,Research & Development,Manufacturing Director,No,0,0.4054,Medium
+1073,Research & Development,Manufacturing Director,No,0,0.4052,Medium
+1931,Research & Development,Research Scientist,No,0,0.405,Medium
+698,Human Resources,Human Resources,No,0,0.404,Medium
+1996,Sales,Sales Representative,No,0,0.4031,Medium
+1477,Sales,Sales Executive,No,0,0.4024,Medium
+1193,Research & Development,Research Scientist,No,0,0.401,Medium
+2046,Sales,Sales Executive,No,0,0.4002,Medium
+1739,Sales,Sales Executive,No,0,0.4,Medium
+1219,Research & Development,Laboratory Technician,No,1,0.4,Medium
+998,Research & Development,Healthcare Representative,Yes,0,0.3998,Medium
+1952,Research & Development,Laboratory Technician,No,0,0.3998,Medium
+1813,Research & Development,Research Scientist,No,0,0.3987,Medium
+495,Research & Development,Research Scientist,No,0,0.3963,Medium
+573,Sales,Sales Executive,No,0,0.3957,Medium
+474,Research & Development,Research Scientist,Yes,0,0.3944,Medium
+894,Research & Development,Laboratory Technician,Yes,0,0.3941,Medium
+682,Sales,Sales Executive,No,0,0.3926,Medium
+825,Research & Development,Research Director,Yes,1,0.3909,Medium
+977,Research & Development,Research Scientist,No,1,0.3901,Medium
+679,Research & Development,Research Scientist,Yes,0,0.3893,Medium
+699,Research & Development,Manufacturing Director,Yes,0,0.3883,Medium
+463,Sales,Sales Executive,Yes,0,0.3875,Medium
+986,Sales,Sales Executive,Yes,1,0.3874,Medium
+184,Human Resources,Human Resources,Yes,0,0.3862,Medium
+833,Research & Development,Manufacturing Director,Yes,0,0.3827,Medium
+284,Research & Development,Research Scientist,Yes,0,0.3823,Medium
+1762,Research & Development,Research Scientist,No,0,0.3819,Medium
+1412,Research & Development,Manufacturing Director,No,0,0.38,Medium
+1392,Research & Development,Research Scientist,Yes,0,0.3797,Medium
+128,Sales,Sales Executive,No,0,0.3796,Medium
+1749,Sales,Sales Executive,No,0,0.3792,Medium
+861,Research & Development,Research Scientist,No,0,0.3788,Medium
+1395,Sales,Sales Executive,No,0,0.3787,Medium
+936,Sales,Sales Executive,No,0,0.3785,Medium
+1119,Sales,Sales Executive,Yes,0,0.3777,Medium
+1864,Sales,Sales Representative,No,0,0.3772,Medium
+1622,Research & Development,Manufacturing Director,No,0,0.3768,Medium
+1692,Research & Development,Laboratory Technician,No,1,0.3748,Medium
+1367,Research & Development,Manufacturing Director,No,0,0.3745,Medium
+766,Sales,Sales Representative,No,0,0.3744,Medium
+1814,Research & Development,Healthcare Representative,No,0,0.3741,Medium
+1291,Research & Development,Research Scientist,Yes,0,0.3738,Medium
+967,Sales,Sales Executive,Yes,1,0.3721,Medium
+957,Research & Development,Laboratory Technician,Yes,0,0.3715,Medium
+1881,Research & Development,Laboratory Technician,No,0,0.3715,Medium
+1746,Human Resources,Human Resources,No,0,0.3711,Medium
+1081,Research & Development,Research Scientist,Yes,1,0.3706,Medium
+1294,Research & Development,Manufacturing Director,Yes,0,0.3697,Medium
+1935,Sales,Sales Executive,No,0,0.3687,Medium
+1003,Sales,Sales Executive,Yes,0,0.3681,Medium
+802,Research & Development,Research Scientist,Yes,0,0.3642,Medium
+605,Research & Development,Manufacturing Director,Yes,0,0.3635,Medium
+1082,Research & Development,Healthcare Representative,No,1,0.3621,Medium
+804,Research & Development,Research Scientist,No,0,0.362,Medium
+878,Human Resources,Human Resources,No,0,0.362,Medium
+1682,Research & Development,Healthcare Representative,No,0,0.3617,Medium
+1333,Research & Development,Laboratory Technician,No,1,0.3598,Medium
+1647,Research & Development,Research Scientist,No,0,0.3598,Medium
+657,Research & Development,Research Scientist,No,0,0.3588,Medium
+1056,Sales,Sales Representative,No,0,0.3569,Medium
+1966,Research & Development,Manufacturing Director,No,0,0.3559,Medium
+22,Research & Development,Laboratory Technician,Yes,0,0.3544,Medium
+240,Sales,Sales Executive,Yes,0,0.3527,Medium
+35,Sales,Sales Executive,No,0,0.3525,Medium
+1885,Research & Development,Research Scientist,Yes,0,0.3511,Medium
+1922,Research & Development,Healthcare Representative,No,0,0.3508,Medium
+499,Research & Development,Healthcare Representative,No,0,0.3505,Medium
+174,Sales,Sales Executive,No,0,0.3501,Medium
+1030,Research & Development,Laboratory Technician,No,0,0.3494,Medium
+578,Research & Development,Laboratory Technician,No,0,0.3484,Medium
+379,Research & Development,Research Scientist,No,0,0.3473,Medium
+2045,Sales,Sales Executive,No,0,0.3469,Medium
+1084,Research & Development,Manufacturing Director,No,0,0.3467,Medium
+838,Research & Development,Research Scientist,No,0,0.3465,Medium
+780,Research & Development,Research Scientist,Yes,1,0.3462,Medium
+1401,Research & Development,Manufacturing Director,Yes,0,0.3454,Medium
+70,Research & Development,Healthcare Representative,Yes,0,0.3451,Medium
+1156,Research & Development,Laboratory Technician,No,1,0.3448,Medium
+1768,Research & Development,Laboratory Technician,No,0,0.3447,Medium
+586,Research & Development,Healthcare Representative,Yes,0,0.3442,Medium
+1044,Sales,Sales Representative,No,0,0.3441,Medium
+1200,Research & Development,Research Scientist,Yes,1,0.3436,Medium
+1585,Sales,Sales Executive,No,0,0.3418,Medium
+1560,Sales,Sales Executive,No,0,0.3409,Medium
+940,Research & Development,Healthcare Representative,Yes,0,0.3388,Medium
+555,Sales,Sales Representative,No,1,0.3357,Medium
+1708,Sales,Sales Executive,No,0,0.3348,Medium
+335,Research & Development,Research Scientist,No,0,0.334,Medium
+496,Research & Development,Healthcare Representative,No,0,0.3321,Medium
+1875,Sales,Sales Representative,No,0,0.332,Medium
+828,Research & Development,Research Scientist,No,1,0.3312,Medium
+134,Research & Development,Research Scientist,No,0,0.3309,Medium
+462,Research & Development,Manufacturing Director,Yes,0,0.33,Medium
+905,Research & Development,Manager,No,0,0.3297,Medium
+179,Research & Development,Manufacturing Director,No,1,0.3291,Medium
+194,Research & Development,Research Scientist,No,0,0.3281,Medium
+667,Sales,Sales Representative,No,1,0.3279,Medium
+809,Research & Development,Manager,No,0,0.3273,Medium
+221,Research & Development,Research Scientist,No,0,0.3272,Medium
+641,Sales,Sales Executive,No,0,0.3268,Medium
+1956,Research & Development,Research Scientist,No,0,0.3262,Medium
+231,Research & Development,Research Scientist,No,0,0.3259,Medium
+121,Sales,Sales Executive,Yes,0,0.3258,Medium
+1718,Research & Development,Laboratory Technician,No,0,0.3247,Medium
+1211,Sales,Sales Executive,No,0,0.3216,Medium
+961,Research & Development,Healthcare Representative,Yes,0,0.3216,Medium
+207,Sales,Sales Executive,No,0,0.321,Medium
+743,Research & Development,Manufacturing Director,Yes,0,0.3206,Medium
+1293,Sales,Sales Executive,No,0,0.3205,Medium
+592,Sales,Sales Executive,No,0,0.3204,Medium
+2068,Research & Development,Laboratory Technician,No,0,0.32,Medium
+1731,Sales,Sales Executive,No,0,0.3198,Medium
+1807,Research & Development,Laboratory Technician,No,1,0.3195,Medium
+2032,Research & Development,Laboratory Technician,No,1,0.3192,Medium
+376,Research & Development,Manager,Yes,1,0.3179,Medium
+649,Research & Development,Research Scientist,Yes,0,0.3159,Medium
+1006,Research & Development,Research Scientist,No,0,0.3159,Medium
+1118,Research & Development,Healthcare Representative,No,0,0.3157,Medium
+1974,Research & Development,Laboratory Technician,Yes,0,0.3153,Medium
+1011,Research & Development,Manufacturing Director,No,0,0.3152,Medium
+521,Research & Development,Laboratory Technician,No,0,0.3149,Medium
+1080,Research & Development,Research Scientist,Yes,0,0.3145,Medium
+192,Research & Development,Research Scientist,No,0,0.3125,Medium
+793,Research & Development,Healthcare Representative,No,0,0.3119,Medium
+872,Research & Development,Manufacturing Director,No,0,0.3106,Medium
+1034,Research & Development,Healthcare Representative,Yes,0,0.3073,Medium
+95,Research & Development,Research Scientist,No,0,0.3065,Medium
+1306,Research & Development,Manager,No,0,0.3056,Medium
+12,Research & Development,Manufacturing Director,No,0,0.3052,Medium
+1865,Human Resources,Human Resources,No,0,0.3041,Medium
+491,Research & Development,Healthcare Representative,No,0,0.3005,Medium
+536,Research & Development,Laboratory Technician,No,0,0.2991,Low
+1754,Sales,Sales Executive,No,0,0.2977,Low
+1722,Human Resources,Human Resources,No,0,0.2964,Low
+97,Research & Development,Laboratory Technician,No,0,0.2955,Low
+486,Research & Development,Laboratory Technician,No,0,0.2952,Low
+481,Sales,Sales Executive,No,0,0.2946,Low
+747,Sales,Sales Executive,No,0,0.2943,Low
+1937,Research & Development,Research Scientist,Yes,0,0.2925,Low
+38,Sales,Manager,No,0,0.2922,Low
+49,Sales,Sales Representative,No,0,0.2914,Low
+920,Research & Development,Manufacturing Director,No,0,0.2914,Low
+975,Sales,Sales Executive,No,0,0.2899,Low
+721,Research & Development,Healthcare Representative,No,0,0.2899,Low
+852,Research & Development,Healthcare Representative,No,0,0.2888,Low
+1475,Research & Development,Research Scientist,No,0,0.2868,Low
+451,Research & Development,Healthcare Representative,No,0,0.2868,Low
+1241,Research & Development,Research Scientist,Yes,0,0.2861,Low
+1321,Research & Development,Manager,Yes,0,0.2857,Low
+1389,Research & Development,Manufacturing Director,Yes,1,0.2856,Low
+1515,Research & Development,Healthcare Representative,Yes,0,0.285,Low
+690,Sales,Sales Executive,No,0,0.2848,Low
+1102,Research & Development,Laboratory Technician,No,0,0.2848,Low
+8,Research & Development,Laboratory Technician,No,0,0.2842,Low
+982,Sales,Sales Executive,No,0,0.2834,Low
+200,Research & Development,Laboratory Technician,No,0,0.2831,Low
+125,Sales,Sales Executive,No,0,0.283,Low
+1506,Research & Development,Research Scientist,No,0,0.2828,Low
+1854,Research & Development,Research Scientist,No,0,0.2825,Low
+155,Research & Development,Laboratory Technician,No,0,0.2804,Low
+1461,Human Resources,Human Resources,No,0,0.2802,Low
+1479,Sales,Sales Executive,No,0,0.2788,Low
+367,Research & Development,Healthcare Representative,No,0,0.2785,Low
+1562,Sales,Sales Executive,No,1,0.2771,Low
+1260,Research & Development,Healthcare Representative,Yes,0,0.2763,Low
+1700,Sales,Sales Executive,No,0,0.2762,Low
+2014,Research & Development,Research Scientist,No,0,0.2759,Low
+1356,Sales,Sales Executive,No,0,0.2756,Low
+903,Sales,Sales Executive,Yes,0,0.2746,Low
+1617,Research & Development,Laboratory Technician,No,0,0.2744,Low
+1050,Sales,Sales Executive,No,0,0.2734,Low
+1683,Human Resources,Human Resources,Yes,0,0.2734,Low
+784,Research & Development,Research Scientist,No,0,0.2729,Low
+1929,Sales,Sales Executive,No,0,0.2711,Low
+277,Research & Development,Research Scientist,Yes,0,0.2698,Low
+1673,Sales,Sales Executive,No,0,0.2685,Low
+1364,Sales,Sales Representative,No,0,0.2677,Low
+342,Research & Development,Manufacturing Director,No,1,0.2672,Low
+1545,Research & Development,Manufacturing Director,No,0,0.2656,Low
+1428,Sales,Sales Executive,No,0,0.2641,Low
+1140,Research & Development,Manufacturing Director,No,0,0.263,Low
+602,Research & Development,Laboratory Technician,No,0,0.2616,Low
+789,Sales,Sales Executive,No,0,0.2605,Low
+197,Research & Development,Research Scientist,No,0,0.2604,Low
+1729,Research & Development,Research Scientist,No,0,0.2604,Low
+1028,Research & Development,Laboratory Technician,No,0,0.2594,Low
+1218,Sales,Sales Executive,Yes,0,0.2583,Low
+517,Research & Development,Laboratory Technician,No,0,0.2581,Low
+74,Sales,Sales Executive,No,0,0.2579,Low
+126,Research & Development,Research Director,No,0,0.2563,Low
+1240,Sales,Sales Executive,No,0,0.2553,Low
+1360,Research & Development,Manufacturing Director,Yes,1,0.2552,Low
+311,Sales,Sales Representative,No,0,0.2549,Low
+176,Sales,Sales Executive,Yes,0,0.2544,Low
+623,Research & Development,Manufacturing Director,No,0,0.2532,Low
+1860,Research & Development,Laboratory Technician,No,0,0.2521,Low
+249,Research & Development,Laboratory Technician,No,0,0.2513,Low
+1103,Research & Development,Healthcare Representative,No,0,0.25,Low
+1162,Research & Development,Research Scientist,No,0,0.2497,Low
+1993,Research & Development,Healthcare Representative,No,0,0.2495,Low
+951,Research & Development,Laboratory Technician,No,0,0.2491,Low
+580,Sales,Sales Executive,Yes,0,0.2464,Low
+247,Research & Development,Research Scientist,No,0,0.2462,Low
+1598,Sales,Sales Executive,No,0,0.2454,Low
+165,Research & Development,Healthcare Representative,No,1,0.2449,Low
+1596,Research & Development,Laboratory Technician,No,0,0.2443,Low
+926,Research & Development,Manufacturing Director,Yes,1,0.2437,Low
+1285,Research & Development,Laboratory Technician,No,0,0.2433,Low
+827,Research & Development,Manufacturing Director,Yes,0,0.2427,Low
+305,Research & Development,Research Scientist,No,0,0.2422,Low
+933,Research & Development,Research Scientist,No,0,0.2416,Low
+1631,Research & Development,Manufacturing Director,No,0,0.2411,Low
+1235,Research & Development,Research Scientist,Yes,0,0.2407,Low
+1973,Human Resources,Manager,Yes,0,0.2405,Low
+304,Research & Development,Laboratory Technician,No,0,0.2401,Low
+507,Sales,Sales Executive,Yes,0,0.2391,Low
+1453,Sales,Sales Executive,No,0,0.2389,Low
+1982,Research & Development,Laboratory Technician,No,0,0.2376,Low
+1912,Sales,Sales Executive,Yes,0,0.2359,Low
+1744,Human Resources,Human Resources,No,0,0.2358,Low
+159,Research & Development,Research Scientist,No,0,0.2343,Low
+245,Research & Development,Laboratory Technician,No,0,0.2338,Low
+341,Research & Development,Manufacturing Director,No,0,0.2338,Low
+1580,Research & Development,Research Scientist,No,0,0.2331,Low
+1002,Research & Development,Laboratory Technician,Yes,0,0.2319,Low
+1550,Human Resources,Manager,Yes,0,0.2314,Low
+842,Sales,Sales Executive,No,1,0.2311,Low
+1745,Research & Development,Research Scientist,No,0,0.2311,Low
+781,Sales,Sales Executive,No,0,0.2309,Low
+611,Research & Development,Manufacturing Director,No,0,0.2308,Low
+888,Research & Development,Laboratory Technician,No,0,0.2301,Low
+1417,Research & Development,Laboratory Technician,No,0,0.23,Low
+52,Sales,Sales Executive,No,0,0.2295,Low
+14,Research & Development,Laboratory Technician,No,0,0.2286,Low
+1794,Human Resources,Human Resources,No,0,0.2283,Low
+1798,Research & Development,Research Scientist,No,0,0.2282,Low
+450,Research & Development,Research Scientist,No,0,0.2274,Low
+1623,Research & Development,Research Scientist,No,0,0.2268,Low
+13,Research & Development,Healthcare Representative,No,0,0.226,Low
+836,Research & Development,Manufacturing Director,No,0,0.2257,Low
+1786,Research & Development,Manager,No,0,0.2257,Low
+439,Research & Development,Research Scientist,No,0,0.2257,Low
+132,Research & Development,Laboratory Technician,No,0,0.2257,Low
+448,Research & Development,Laboratory Technician,No,0,0.2254,Low
+291,Sales,Sales Executive,No,1,0.2254,Low
+1165,Sales,Sales Executive,No,1,0.225,Low
+800,Sales,Sales Executive,No,0,0.224,Low
+1109,Research & Development,Manager,No,0,0.224,Low
+1340,Research & Development,Research Scientist,No,0,0.2239,Low
+1553,Research & Development,Healthcare Representative,No,0,0.2239,Low
+314,Sales,Sales Executive,No,0,0.2237,Low
+1314,Human Resources,Human Resources,No,0,0.2235,Low
+1847,Research & Development,Research Scientist,Yes,0,0.2231,Low
+1495,Sales,Sales Representative,No,0,0.2229,Low
+1361,Research & Development,Laboratory Technician,No,0,0.2228,Low
+806,Research & Development,Laboratory Technician,No,0,0.2228,Low
+171,Research & Development,Research Scientist,No,0,0.2226,Low
+1257,Research & Development,Research Scientist,No,0,0.2222,Low
+30,Research & Development,Research Scientist,No,0,0.222,Low
+1032,Research & Development,Manufacturing Director,Yes,0,0.2219,Low
+820,Research & Development,Manager,Yes,0,0.2207,Low
+1628,Research & Development,Manufacturing Director,No,0,0.2205,Low
+705,Research & Development,Research Scientist,No,0,0.2203,Low
+1842,Human Resources,Human Resources,No,1,0.2201,Low
+1060,Research & Development,Research Scientist,No,0,0.2195,Low
+340,Research & Development,Research Scientist,No,0,0.2192,Low
+548,Research & Development,Manufacturing Director,No,0,0.2188,Low
+407,Research & Development,Laboratory Technician,No,0,0.2178,Low
+230,Sales,Sales Executive,No,0,0.2174,Low
+1859,Research & Development,Healthcare Representative,No,0,0.2162,Low
+1469,Sales,Sales Executive,No,0,0.2161,Low
+339,Research & Development,Manufacturing Director,No,0,0.214,Low
+1574,Research & Development,Research Scientist,No,0,0.2138,Low
+164,Research & Development,Research Scientist,No,0,0.2138,Low
+834,Research & Development,Research Scientist,No,0,0.2129,Low
+616,Research & Development,Healthcare Representative,Yes,0,0.2106,Low
+1207,Human Resources,Human Resources,No,0,0.2105,Low
+353,Research & Development,Research Scientist,No,0,0.2095,Low
+995,Research & Development,Research Scientist,No,0,0.2081,Low
+105,Research & Development,Research Scientist,No,0,0.2076,Low
+1706,Sales,Sales Executive,Yes,0,0.2075,Low
+620,Sales,Sales Executive,No,0,0.2066,Low
+680,Research & Development,Research Scientist,No,0,0.2052,Low
+1303,Research & Development,Research Scientist,No,0,0.2051,Low
+1076,Sales,Sales Executive,No,0,0.2046,Low
+887,Research & Development,Research Scientist,No,0,0.2044,Low
+11,Research & Development,Laboratory Technician,No,0,0.2039,Low
+2044,Sales,Sales Executive,No,1,0.2038,Low
+56,Sales,Sales Executive,No,0,0.2029,Low
+895,Research & Development,Research Scientist,Yes,0,0.2016,Low
+406,Sales,Sales Executive,No,0,0.2015,Low
+141,Research & Development,Research Director,Yes,0,0.2013,Low
+215,Sales,Sales Executive,No,0,0.201,Low
+531,Research & Development,Manager,Yes,0,0.2006,Low
+242,Research & Development,Research Scientist,No,0,0.1999,Low
+868,Sales,Sales Executive,No,0,0.1998,Low
+712,Sales,Sales Executive,No,0,0.1992,Low
+202,Research & Development,Research Scientist,No,0,0.1991,Low
+1022,Research & Development,Healthcare Representative,No,0,0.1991,Low
+661,Research & Development,Research Director,Yes,0,0.1989,Low
+428,Research & Development,Manager,No,0,0.198,Low
+2061,Research & Development,Laboratory Technician,No,0,0.1976,Low
+334,Research & Development,Research Scientist,No,0,0.1972,Low
+1369,Research & Development,Laboratory Technician,No,0,0.1971,Low
+1949,Research & Development,Laboratory Technician,No,0,0.197,Low
+57,Research & Development,Laboratory Technician,No,0,0.1968,Low
+1242,Research & Development,Research Director,Yes,0,0.1964,Low
+912,Research & Development,Laboratory Technician,No,0,0.1962,Low
+969,Research & Development,Healthcare Representative,No,0,0.1962,Low
+241,Research & Development,Research Scientist,Yes,0,0.194,Low
+1374,Research & Development,Research Scientist,No,0,0.1922,Low
+102,Research & Development,Research Director,No,0,0.1922,Low
+224,Research & Development,Research Scientist,Yes,0,0.1919,Low
+1591,Sales,Manager,Yes,0,0.1917,Low
+2031,Research & Development,Manager,No,0,0.1916,Low
+966,Research & Development,Manufacturing Director,No,0,0.1904,Low
+452,Research & Development,Research Scientist,No,0,0.1891,Low
+1513,Research & Development,Laboratory Technician,No,0,0.189,Low
+847,Human Resources,Human Resources,No,0,0.1885,Low
+1252,Research & Development,Healthcare Representative,No,0,0.1882,Low
+199,Research & Development,Manager,No,0,0.1877,Low
+859,Sales,Sales Executive,No,0,0.1871,Low
+1525,Research & Development,Manufacturing Director,No,0,0.1864,Low
+1062,Research & Development,Healthcare Representative,No,0,0.186,Low
+949,Research & Development,Research Scientist,No,0,0.1853,Low
+1061,Research & Development,Research Director,Yes,0,0.1836,Low
+1909,Sales,Sales Executive,No,0,0.183,Low
+53,Research & Development,Laboratory Technician,No,0,0.1823,Low
+813,Research & Development,Laboratory Technician,No,0,0.1822,Low
+754,Sales,Sales Executive,No,0,0.1815,Low
+1445,Sales,Sales Executive,Yes,0,0.1811,Low
+244,Sales,Sales Executive,No,0,0.1801,Low
+897,Sales,Sales Executive,No,0,0.1798,Low
+1592,Research & Development,Research Scientist,No,0,0.1795,Low
+1954,Research & Development,Healthcare Representative,No,0,0.1788,Low
+677,Sales,Sales Executive,No,0,0.1782,Low
+206,Research & Development,Laboratory Technician,No,0,0.1781,Low
+1501,Research & Development,Healthcare Representative,Yes,0,0.1781,Low
+1094,Research & Development,Laboratory Technician,No,0,0.1778,Low
+211,Research & Development,Manufacturing Director,No,0,0.1776,Low
+523,Sales,Sales Executive,No,0,0.1768,Low
+1265,Research & Development,Research Scientist,No,0,0.1767,Low
+1701,Research & Development,Research Scientist,No,0,0.1764,Low
+1755,Research & Development,Research Scientist,Yes,0,0.1744,Low
+1555,Research & Development,Research Scientist,No,0,0.1743,Low
+615,Sales,Sales Executive,No,0,0.1734,Low
+1471,Research & Development,Laboratory Technician,No,0,0.1725,Low
+857,Sales,Sales Executive,Yes,0,0.172,Low
+332,Research & Development,Laboratory Technician,No,0,0.1713,Low
+1254,Sales,Sales Executive,No,0,0.1698,Low
+1681,Sales,Sales Executive,Yes,0,0.1684,Low
+1466,Sales,Sales Executive,No,0,0.1668,Low
+1654,Research & Development,Manufacturing Director,No,0,0.1662,Low
+1105,Sales,Sales Executive,Yes,0,0.166,Low
+1460,Research & Development,Healthcare Representative,Yes,0,0.1658,Low
+1012,Research & Development,Research Scientist,No,0,0.1654,Low
+1892,Research & Development,Manager,No,0,0.1645,Low
+372,Research & Development,Healthcare Representative,Yes,0,0.1643,Low
+388,Sales,Sales Executive,No,0,0.1628,Low
+1732,Sales,Sales Executive,Yes,0,0.162,Low
+101,Research & Development,Research Director,Yes,0,0.1619,Low
+534,Sales,Sales Executive,No,0,0.1616,Low
+1473,Research & Development,Healthcare Representative,No,0,0.1612,Low
+346,Research & Development,Research Scientist,No,0,0.1605,Low
+1358,Research & Development,Laboratory Technician,No,0,0.1586,Low
+812,Research & Development,Laboratory Technician,No,0,0.1582,Low
+430,Research & Development,Laboratory Technician,No,0,0.158,Low
+1529,Research & Development,Healthcare Representative,No,0,0.1578,Low
+1772,Research & Development,Laboratory Technician,No,0,0.1576,Low
+1873,Research & Development,Research Scientist,No,0,0.1569,Low
+1309,Research & Development,Laboratory Technician,No,1,0.1569,Low
+271,Research & Development,Manufacturing Director,No,0,0.1566,Low
+675,Research & Development,Research Scientist,No,0,0.156,Low
+1721,Research & Development,Laboratory Technician,No,0,0.1555,Low
+18,Research & Development,Laboratory Technician,No,0,0.1554,Low
+151,Research & Development,Research Scientist,No,0,0.1544,Low
+1163,Sales,Sales Executive,No,0,0.1543,Low
+2019,Sales,Sales Representative,No,0,0.1542,Low
+1523,Research & Development,Research Director,No,0,0.1541,Low
+1152,Human Resources,Human Resources,No,0,0.1534,Low
+154,Sales,Sales Executive,No,0,0.1531,Low
+1976,Research & Development,Research Scientist,No,0,0.1525,Low
+1114,Sales,Sales Executive,No,0,0.1511,Low
+468,Research & Development,Research Director,No,0,0.1497,Low
+498,Sales,Sales Executive,No,0,0.1496,Low
+923,Research & Development,Research Scientist,No,1,0.1493,Low
+458,Sales,Sales Executive,No,0,0.1491,Low
+522,Research & Development,Research Director,No,0,0.1487,Low
+118,Sales,Sales Executive,No,1,0.1487,Low
+1839,Research & Development,Research Scientist,No,0,0.1487,Low
+228,Sales,Sales Executive,No,0,0.1483,Low
+264,Research & Development,Manager,No,0,0.1482,Low
+497,Research & Development,Laboratory Technician,No,0,0.1476,Low
+464,Research & Development,Manufacturing Director,No,0,0.1474,Low
+568,Sales,Manager,No,0,0.1468,Low
+178,Research & Development,Manufacturing Director,No,0,0.1462,Low
+1802,Research & Development,Laboratory Technician,No,0,0.1458,Low
+560,Research & Development,Research Scientist,No,0,0.1451,Low
+880,Research & Development,Manufacturing Director,Yes,0,0.1448,Low
+471,Research & Development,Laboratory Technician,No,0,0.1447,Low
+1482,Research & Development,Research Scientist,No,0,0.1445,Low
+715,Research & Development,Research Scientist,No,0,0.1443,Low
+223,Research & Development,Healthcare Representative,Yes,0,0.1443,Low
+1322,Research & Development,Manufacturing Director,No,0,0.1436,Low
+2048,Research & Development,Research Scientist,No,0,0.1436,Low
+621,Sales,Sales Executive,No,0,0.1435,Low
+1756,Sales,Sales Executive,No,0,0.1434,Low
+571,Research & Development,Laboratory Technician,No,0,0.1419,Low
+152,Sales,Sales Executive,No,0,0.1415,Low
+293,Sales,Sales Executive,No,0,0.1392,Low
+945,Research & Development,Research Scientist,No,0,0.1389,Low
+1852,Research & Development,Laboratory Technician,No,0,0.1376,Low
+1918,Research & Development,Laboratory Technician,No,0,0.1373,Low
+1068,Research & Development,Research Scientist,No,0,0.1372,Low
+312,Sales,Sales Executive,No,0,0.137,Low
+1430,Research & Development,Research Director,No,0,0.1367,Low
+1829,Research & Development,Healthcare Representative,No,0,0.1364,Low
+204,Sales,Sales Executive,No,0,0.1364,Low
+1127,Research & Development,Healthcare Representative,No,1,0.1364,Low
+1782,Research & Development,Laboratory Technician,No,0,0.1361,Low
+1027,Research & Development,Manufacturing Director,No,0,0.1361,Low
+112,Research & Development,Manufacturing Director,No,0,0.1352,Low
+717,Research & Development,Healthcare Representative,No,0,0.1347,Low
+1751,Research & Development,Research Scientist,No,0,0.1346,Low
+1431,Research & Development,Research Scientist,No,0,0.1335,Low
+2007,Research & Development,Research Scientist,No,0,0.1327,Low
+1948,Research & Development,Research Scientist,Yes,0,0.1323,Low
+162,Research & Development,Research Director,No,0,0.1321,Low
+1938,Sales,Manager,Yes,0,0.1317,Low
+1601,Research & Development,Laboratory Technician,No,0,0.1314,Low
+1581,Research & Development,Research Scientist,No,0,0.1309,Low
+302,Sales,Sales Executive,No,0,0.1305,Low
+613,Sales,Manager,No,0,0.1305,Low
+924,Research & Development,Healthcare Representative,Yes,0,0.1302,Low
+1184,Research & Development,Healthcare Representative,No,0,0.1301,Low
+1039,Sales,Sales Executive,Yes,0,0.1298,Low
+987,Research & Development,Manufacturing Director,Yes,0,0.1282,Low
+393,Research & Development,Healthcare Representative,No,0,0.1275,Low
+58,Research & Development,Research Director,No,1,0.1267,Low
+1224,Research & Development,Laboratory Technician,No,0,0.1262,Low
+1225,Research & Development,Research Scientist,No,0,0.1256,Low
+1849,Sales,Sales Executive,No,0,0.1256,Low
+1588,Sales,Sales Executive,No,0,0.1249,Low
+83,Research & Development,Healthcare Representative,No,0,0.1234,Low
+40,Research & Development,Healthcare Representative,Yes,0,0.123,Low
+1206,Research & Development,Research Scientist,No,0,0.1226,Low
+1582,Sales,Sales Executive,No,0,0.1213,Low
+865,Research & Development,Research Scientist,No,0,0.1209,Low
+1543,Research & Development,Research Scientist,No,0,0.1209,Low
+1866,Research & Development,Manager,No,0,0.1203,Low
+227,Research & Development,Research Scientist,No,0,0.1193,Low
+1994,Research & Development,Laboratory Technician,No,0,0.1189,Low
+1289,Human Resources,Human Resources,No,0,0.1186,Low
+575,Research & Development,Research Director,No,0,0.1186,Low
+543,Research & Development,Manufacturing Director,Yes,0,0.118,Low
+1775,Research & Development,Manufacturing Director,Yes,0,0.1176,Low
+465,Research & Development,Research Scientist,No,0,0.1176,Low
+532,Sales,Sales Executive,No,0,0.1175,Low
+722,Sales,Sales Executive,No,0,0.1174,Low
+515,Research & Development,Laboratory Technician,No,0,0.1173,Low
+1026,Research & Development,Manufacturing Director,No,0,0.1156,Low
+2057,Research & Development,Manufacturing Director,No,0,0.1153,Low
+378,Sales,Sales Executive,No,0,0.1152,Low
+1161,Research & Development,Healthcare Representative,No,0,0.1147,Low
+775,Research & Development,Manufacturing Director,No,0,0.1142,Low
+1478,Sales,Sales Executive,No,0,0.1141,Low
+671,Research & Development,Manager,Yes,0,0.114,Low
+733,Research & Development,Manufacturing Director,No,0,0.1135,Low
+1133,Research & Development,Manufacturing Director,No,0,0.1134,Low
+1137,Sales,Sales Executive,No,0,0.1132,Low
+422,Research & Development,Healthcare Representative,Yes,0,0.1128,Low
+595,Sales,Sales Executive,No,0,0.1128,Low
+1898,Sales,Sales Executive,No,0,0.1114,Low
+1871,Research & Development,Research Scientist,No,0,0.1113,Low
+1243,Sales,Sales Executive,Yes,0,0.111,Low
+1803,Research & Development,Healthcare Representative,No,0,0.1108,Low
+845,Research & Development,Manufacturing Director,No,0,0.1103,Low
+1190,Sales,Sales Representative,No,0,0.1093,Low
+1143,Research & Development,Research Scientist,No,0,0.1093,Low
+1485,Research & Development,Research Director,No,0,0.1091,Low
+1619,Research & Development,Laboratory Technician,No,0,0.109,Low
+387,Sales,Sales Executive,No,0,0.109,Low
+869,Human Resources,Human Resources,No,0,0.1079,Low
+1546,Research & Development,Research Scientist,No,0,0.1077,Low
+2,Research & Development,Research Scientist,No,0,0.107,Low
+1962,Sales,Sales Executive,Yes,0,0.1067,Low
+762,Research & Development,Healthcare Representative,No,0,0.1066,Low
+930,Research & Development,Research Scientist,No,0,0.1065,Low
+992,Sales,Manager,No,0,0.1049,Low
+567,Sales,Sales Executive,No,0,0.1045,Low
+1578,Sales,Manager,No,0,0.1045,Low
+158,Sales,Manager,Yes,0,0.1045,Low
+1166,Research & Development,Research Director,No,0,0.1043,Low
+902,Research & Development,Healthcare Representative,No,0,0.1041,Low
+153,Research & Development,Manager,No,0,0.1035,Low
+483,Research & Development,Laboratory Technician,Yes,0,0.1035,Low
+1120,Research & Development,Research Scientist,No,0,0.103,Low
+1969,Research & Development,Research Scientist,No,0,0.1013,Low
+1618,Research & Development,Manufacturing Director,No,0,0.1012,Low
+412,Research & Development,Healthcare Representative,No,0,0.1012,Low
+562,Research & Development,Laboratory Technician,No,0,0.1012,Low
+381,Research & Development,Manager,No,0,0.1008,Low
+1346,Research & Development,Research Scientist,No,0,0.1007,Low
+1809,Research & Development,Manufacturing Director,No,1,0.0992,Low
+421,Research & Development,Research Director,No,0,0.099,Low
+1441,Research & Development,Research Scientist,No,0,0.097,Low
+1689,Research & Development,Healthcare Representative,No,0,0.0959,Low
+73,Research & Development,Research Director,Yes,0,0.0953,Low
+177,Human Resources,Human Resources,No,0,0.095,Low
+1497,Sales,Sales Executive,No,0,0.0949,Low
+1047,Sales,Sales Executive,No,0,0.0942,Low
+909,Human Resources,Human Resources,No,0,0.094,Low
+477,Research & Development,Healthcare Representative,No,0,0.0933,Low
+526,Research & Development,Healthcare Representative,Yes,0,0.0926,Low
+1128,Research & Development,Research Director,No,0,0.0926,Low
+1778,Human Resources,Human Resources,No,0,0.0922,Low
+981,Sales,Manager,No,0,0.0914,Low
+476,Sales,Sales Executive,No,0,0.0912,Low
+1270,Research & Development,Research Scientist,No,0,0.0912,Low
+1687,Research & Development,Laboratory Technician,No,0,0.0907,Low
+1124,Sales,Manager,No,0,0.0906,Low
+260,Research & Development,Research Scientist,No,0,0.0904,Low
+298,Sales,Manager,Yes,0,0.0903,Low
+338,Research & Development,Research Scientist,No,0,0.0901,Low
+524,Research & Development,Manufacturing Director,No,0,0.0897,Low
+2024,Sales,Sales Executive,No,0,0.0896,Low
+1324,Sales,Sales Executive,Yes,0,0.0896,Low
+143,Research & Development,Research Scientist,No,0,0.0893,Low
+138,Research & Development,Research Scientist,No,0,0.0892,Low
+1221,Research & Development,Laboratory Technician,No,0,0.0891,Low
+728,Sales,Sales Executive,No,0,0.0889,Low
+776,Sales,Manager,No,0,0.0882,Low
+1013,Research & Development,Manufacturing Director,No,0,0.0879,Low
+2034,Research & Development,Manufacturing Director,No,0,0.0875,Low
+408,Research & Development,Manufacturing Director,No,0,0.0874,Low
+110,Research & Development,Manufacturing Director,No,0,0.0873,Low
+1457,Sales,Sales Executive,No,1,0.0867,Low
+1737,Research & Development,Laboratory Technician,Yes,0,0.0866,Low
+1097,Research & Development,Research Scientist,No,0,0.0866,Low
+350,Research & Development,Manufacturing Director,No,0,0.0865,Low
+1602,Sales,Manager,No,0,0.0862,Low
+1071,Research & Development,Research Scientist,No,0,0.0854,Low
+1499,Human Resources,Human Resources,No,0,0.085,Low
+160,Sales,Sales Executive,No,0,0.0846,Low
+714,Sales,Sales Executive,Yes,0,0.0845,Low
+797,Research & Development,Research Scientist,No,0,0.0844,Low
+1177,Research & Development,Laboratory Technician,No,0,0.084,Low
+1986,Sales,Sales Executive,No,0,0.0839,Low
+419,Research & Development,Laboratory Technician,No,0,0.0832,Low
+1029,Sales,Manager,No,0,0.0832,Low
+1823,Sales,Sales Executive,No,0,0.0827,Low
+709,Sales,Sales Executive,No,0,0.0827,Low
+1308,Research & Development,Research Scientist,No,0,0.0824,Low
+787,Research & Development,Manager,Yes,1,0.0822,Low
+626,Sales,Sales Executive,No,0,0.0821,Low
+624,Research & Development,Healthcare Representative,No,0,0.0821,Low
+1651,Research & Development,Healthcare Representative,No,0,0.0812,Low
+306,Research & Development,Research Director,Yes,0,0.0809,Low
+1349,Sales,Sales Executive,No,0,0.0808,Low
+1383,Research & Development,Healthcare Representative,No,0,0.0807,Low
+442,Research & Development,Manufacturing Director,No,0,0.0805,Low
+309,Research & Development,Research Scientist,No,0,0.0802,Low
+1595,Research & Development,Manager,No,0,0.0802,Low
+516,Sales,Sales Executive,No,0,0.0801,Low
+1298,Research & Development,Manufacturing Director,Yes,0,0.08,Low
+337,Research & Development,Research Director,No,0,0.0795,Low
+958,Research & Development,Laboratory Technician,No,0,0.0789,Low
+1317,Research & Development,Research Director,Yes,0,0.0787,Low
+259,Research & Development,Manager,No,0,0.0786,Low
+1557,Sales,Sales Executive,No,0,0.0786,Low
+1727,Research & Development,Healthcare Representative,No,0,0.0771,Low
+544,Research & Development,Research Scientist,No,0,0.0767,Low
+942,Research & Development,Healthcare Representative,Yes,0,0.0767,Low
+1911,Research & Development,Research Director,No,0,0.0766,Low
+2065,Sales,Sales Executive,No,0,0.0764,Low
+54,Research & Development,Laboratory Technician,No,0,0.0764,Low
+704,Research & Development,Laboratory Technician,No,0,0.0762,Low
+867,Research & Development,Manufacturing Director,No,0,0.0759,Low
+1025,Research & Development,Manufacturing Director,No,0,0.0756,Low
+1764,Research & Development,Research Scientist,No,0,0.0755,Low
+1615,Research & Development,Manufacturing Director,No,0,0.0754,Low
+410,Sales,Manager,No,0,0.0752,Low
+1312,Research & Development,Healthcare Representative,No,0,0.0752,Low
+1267,Sales,Manager,No,0,0.0744,Low
+1989,Research & Development,Laboratory Technician,No,0,0.074,Low
+826,Research & Development,Research Scientist,No,0,0.0738,Low
+1231,Human Resources,Human Resources,No,0,0.0735,Low
+2041,Sales,Sales Executive,No,0,0.0733,Low
+1352,Human Resources,Manager,Yes,0,0.0729,Low
+1259,Research & Development,Research Scientist,No,0,0.0729,Low
+283,Sales,Sales Executive,No,1,0.0723,Low
+336,Research & Development,Manager,No,0,0.0721,Low
+501,Research & Development,Research Scientist,No,0,0.0711,Low
+129,Sales,Sales Executive,No,0,0.0709,Low
+1965,Sales,Sales Executive,No,0,0.0708,Low
+597,Sales,Manager,No,0,0.0699,Low
+239,Research & Development,Laboratory Technician,No,0,0.0699,Low
+2062,Research & Development,Healthcare Representative,No,0,0.0696,Low
+116,Research & Development,Laboratory Technician,No,0,0.0696,Low
+947,Sales,Sales Executive,No,0,0.0687,Low
+823,Research & Development,Manufacturing Director,No,0,0.0683,Low
+456,Sales,Sales Executive,No,0,0.068,Low
+86,Research & Development,Research Scientist,No,0,0.0679,Low
+1947,Research & Development,Research Scientist,No,0,0.0673,Low
+579,Research & Development,Research Scientist,No,0,0.0672,Low
+218,Research & Development,Research Scientist,No,0,0.0669,Low
+420,Sales,Sales Executive,No,0,0.0668,Low
+786,Sales,Sales Executive,No,0,0.0666,Low
+42,Sales,Sales Representative,No,1,0.0665,Low
+1446,Sales,Sales Executive,No,0,0.0649,Low
+1812,Sales,Sales Executive,No,0,0.0645,Low
+1834,Research & Development,Research Scientist,No,0,0.0631,Low
+1951,Sales,Sales Executive,No,0,0.0631,Low
+1707,Research & Development,Research Scientist,No,0,0.0631,Low
+1005,Research & Development,Manufacturing Director,Yes,0,0.0627,Low
+287,Research & Development,Healthcare Representative,No,0,0.0625,Low
+1191,Research & Development,Manager,No,0,0.0624,Low
+253,Research & Development,Manager,No,0,0.0618,Low
+664,Research & Development,Manager,No,0,0.0615,Low
+1903,Research & Development,Healthcare Representative,No,0,0.0614,Low
+1661,Research & Development,Healthcare Representative,Yes,0,0.0608,Low
+319,Research & Development,Manager,No,0,0.0602,Low
+1544,Research & Development,Healthcare Representative,No,0,0.0602,Low
+1009,Research & Development,Manufacturing Director,No,0,0.0598,Low
+1192,Research & Development,Laboratory Technician,No,0,0.0595,Low
+217,Research & Development,Research Scientist,No,0,0.0594,Low
+1800,Research & Development,Research Director,No,0,0.0594,Low
+1355,Sales,Sales Executive,No,0,0.059,Low
+63,Research & Development,Laboratory Technician,No,0,0.059,Low
+1375,Research & Development,Healthcare Representative,No,0,0.0589,Low
+460,Research & Development,Manufacturing Director,No,0,0.0588,Low
+1621,Research & Development,Research Scientist,No,0,0.0582,Low
+2016,Sales,Sales Executive,No,0,0.0581,Low
+226,Research & Development,Manager,No,0,0.0578,Low
+20,Research & Development,Manufacturing Director,No,0,0.0578,Low
+625,Sales,Manager,No,0,0.0576,Low
+1315,Research & Development,Laboratory Technician,No,0,0.0576,Low
+1238,Research & Development,Research Scientist,No,0,0.0571,Low
+107,Research & Development,Research Scientist,Yes,0,0.0567,Low
+292,Research & Development,Manufacturing Director,No,0,0.0567,Low
+479,Sales,Sales Executive,No,0,0.0557,Low
+734,Human Resources,Manager,No,0,0.0557,Low
+1757,Sales,Sales Executive,No,0,0.0553,Low
+769,Research & Development,Laboratory Technician,No,0,0.0548,Low
+1024,Research & Development,Healthcare Representative,No,0,0.0547,Low
+855,Sales,Sales Executive,No,0,0.0546,Low
+1703,Research & Development,Healthcare Representative,Yes,0,0.0538,Low
+2035,Sales,Sales Executive,No,0,0.0532,Low
+1677,Research & Development,Manager,No,0,0.0531,Low
+843,Research & Development,Research Director,No,0,0.053,Low
+1638,Research & Development,Manufacturing Director,Yes,0,0.0524,Low
+707,Sales,Sales Executive,No,0,0.0521,Low
+1573,Research & Development,Manufacturing Director,No,1,0.0521,Low
+1867,Research & Development,Research Director,No,0,0.052,Low
+990,Sales,Sales Executive,No,0,0.0519,Low
+273,Research & Development,Manufacturing Director,No,0,0.0519,Low
+1527,Sales,Manager,No,0,0.0505,Low
+84,Research & Development,Manager,Yes,0,0.0503,Low
+599,Sales,Sales Executive,No,0,0.0502,Low
+391,Research & Development,Research Scientist,No,0,0.0501,Low
+349,Sales,Sales Executive,No,0,0.0499,Low
+1085,Research & Development,Research Scientist,No,0,0.0497,Low
+985,Sales,Sales Executive,No,0,0.0497,Low
+1233,Sales,Sales Executive,Yes,0,0.0495,Low
+1999,Research & Development,Research Scientist,No,0,0.0495,Low
+1288,Research & Development,Manager,No,0,0.049,Low
+23,Sales,Manager,No,0,0.0489,Low
+395,Research & Development,Research Scientist,No,0,0.0487,Low
+574,Research & Development,Manufacturing Director,No,0,0.0487,Low
+1763,Research & Development,Healthcare Representative,No,0,0.0487,Low
+98,Research & Development,Manufacturing Director,No,0,0.0482,Low
+373,Research & Development,Laboratory Technician,No,0,0.048,Low
+1552,Research & Development,Healthcare Representative,Yes,0,0.0478,Low
+655,Research & Development,Research Scientist,No,0,0.0473,Low
+106,Sales,Sales Executive,No,0,0.047,Low
+117,Research & Development,Healthcare Representative,No,0,0.047,Low
+1196,Research & Development,Manufacturing Director,No,0,0.0466,Low
+1459,Research & Development,Manufacturing Director,No,1,0.0458,Low
+1941,Research & Development,Research Director,No,0,0.0455,Low
+1516,Research & Development,Manager,No,0,0.0449,Low
+96,Research & Development,Research Scientist,No,0,0.0448,Low
+1863,Sales,Sales Executive,No,0,0.0446,Low
+2052,Research & Development,Research Scientist,No,0,0.044,Low
+659,Research & Development,Healthcare Representative,No,0,0.0438,Low
+1074,Research & Development,Manager,No,0,0.0435,Low
+1590,Research & Development,Healthcare Representative,No,0,0.0434,Low
+520,Research & Development,Research Director,No,0,0.0434,Low
+1280,Sales,Manager,No,0,0.0433,Low
+1858,Human Resources,Human Resources,No,0,0.0431,Low
+1268,Sales,Sales Executive,Yes,0,0.0429,Low
+386,Research & Development,Research Director,Yes,0,0.0428,Low
+1088,Research & Development,Healthcare Representative,No,0,0.0425,Low
+742,Research & Development,Research Director,No,0,0.0424,Low
+1627,Research & Development,Laboratory Technician,No,0,0.0414,Low
+710,Research & Development,Research Scientist,No,0,0.0411,Low
+972,Research & Development,Laboratory Technician,No,0,0.0408,Low
+333,Sales,Sales Executive,No,0,0.0406,Low
+1283,Research & Development,Manufacturing Director,No,0,0.0405,Low
+1869,Sales,Sales Executive,No,1,0.0404,Low
+1696,Research & Development,Laboratory Technician,No,0,0.0398,Low
+2017,Research & Development,Research Director,Yes,0,0.0397,Low
+1771,Research & Development,Research Scientist,No,0,0.0393,Low
+256,Research & Development,Manufacturing Director,No,0,0.0392,Low
+1644,Research & Development,Manager,No,0,0.0391,Low
+1246,Research & Development,Research Scientist,No,0,0.039,Low
+683,Research & Development,Research Scientist,No,0,0.0389,Low
+1182,Research & Development,Manufacturing Director,No,0,0.0387,Low
+1824,Sales,Manager,No,0,0.0386,Low
+500,Sales,Sales Executive,No,0,0.0382,Low
+2025,Research & Development,Manufacturing Director,No,0,0.0378,Low
+1664,Research & Development,Healthcare Representative,No,0,0.0376,Low
+2008,Research & Development,Research Scientist,No,0,0.0372,Low
+1038,Sales,Manager,No,1,0.0365,Low
+487,Research & Development,Manufacturing Director,No,0,0.0365,Low
+1018,Research & Development,Manufacturing Director,No,0,0.036,Low
+1789,Research & Development,Research Director,Yes,0,0.0353,Low
+551,Research & Development,Healthcare Representative,No,0,0.0353,Low
+830,Research & Development,Manufacturing Director,No,0,0.0346,Low
+2036,Sales,Sales Executive,No,0,0.0343,Low
+653,Sales,Sales Executive,No,0,0.0342,Low
+77,Research & Development,Manufacturing Director,No,0,0.0342,Low
+1888,Research & Development,Manufacturing Director,No,0,0.0339,Low
+1096,Research & Development,Manufacturing Director,No,0,0.0334,Low
+1363,Research & Development,Manufacturing Director,No,0,0.0333,Low
+1712,Research & Development,Healthcare Representative,No,0,0.0333,Low
+1607,Research & Development,Research Scientist,No,0,0.0332,Low
+844,Research & Development,Research Director,Yes,0,0.0331,Low
+461,Research & Development,Research Director,Yes,0,0.033,Low
+882,Research & Development,Laboratory Technician,No,0,0.033,Low
+840,Sales,Sales Executive,No,1,0.0328,Low
+1338,Human Resources,Manager,No,0,0.0321,Low
+1805,Human Resources,Human Resources,No,0,0.032,Low
+377,Research & Development,Research Scientist,No,0,0.0316,Low
+1770,Research & Development,Research Director,No,0,0.0315,Low
+1249,Research & Development,Research Scientist,No,0,0.0312,Low
+689,Research & Development,Manufacturing Director,No,0,0.0312,Low
+1971,Research & Development,Healthcare Representative,No,0,0.0309,Low
+1830,Research & Development,Research Scientist,No,0,0.0309,Low
+1698,Research & Development,Laboratory Technician,No,0,0.0305,Low
+1007,Research & Development,Manufacturing Director,No,0,0.0303,Low
+1474,Research & Development,Research Scientist,No,0,0.0302,Low
+2037,Sales,Sales Executive,No,0,0.0302,Low
+1671,Research & Development,Research Scientist,No,0,0.0301,Low
+303,Sales,Sales Executive,No,0,0.0297,Low
+307,Sales,Sales Executive,No,0,0.0296,Low
+1334,Research & Development,Manager,Yes,0,0.0294,Low
+2051,Research & Development,Research Scientist,No,0,0.0293,Low
+2015,Research & Development,Research Director,No,0,0.0292,Low
+170,Research & Development,Manufacturing Director,No,0,0.0292,Low
+1099,Research & Development,Healthcare Representative,No,0,0.0292,Low
+1483,Research & Development,Research Scientist,No,0,0.029,Low
+1382,Research & Development,Research Scientist,No,0,0.0287,Low
+288,Research & Development,Healthcare Representative,No,0,0.0284,Low
+824,Research & Development,Research Scientist,No,0,0.0284,Low
+1934,Research & Development,Research Scientist,No,0,0.0283,Low
+1900,Research & Development,Manager,No,0,0.0271,Low
+1256,Research & Development,Manager,No,0,0.0271,Low
+195,Sales,Sales Executive,No,0,0.0266,Low
+36,Research & Development,Healthcare Representative,No,0,0.0265,Low
+1217,Research & Development,Research Director,No,0,0.0262,Low
+606,Sales,Sales Executive,No,0,0.0262,Low
+631,Sales,Sales Executive,No,1,0.0261,Low
+94,Research & Development,Research Scientist,No,0,0.026,Low
+638,Research & Development,Research Director,Yes,0,0.026,Low
+76,Research & Development,Laboratory Technician,No,0,0.0255,Low
+505,Research & Development,Manager,Yes,0,0.0254,Low
+1658,Research & Development,Research Scientist,No,0,0.0251,Low
+296,Research & Development,Research Director,No,0,0.0248,Low
+1295,Research & Development,Healthcare Representative,No,1,0.0246,Low
+182,Sales,Sales Executive,No,0,0.0246,Low
+1799,Research & Development,Research Scientist,No,0,0.0245,Low
+1670,Sales,Sales Executive,No,0,0.0243,Low
+996,Research & Development,Laboratory Technician,No,0,0.0243,Low
+384,Research & Development,Manufacturing Director,No,0,0.0241,Low
+1655,Research & Development,Research Director,No,0,0.0241,Low
+1940,Research & Development,Research Scientist,No,0,0.0232,Low
+1995,Sales,Sales Executive,No,0,0.0229,Low
+252,Research & Development,Research Scientist,No,0,0.0228,Low
+250,Research & Development,Manufacturing Director,No,0,0.0227,Low
+791,Research & Development,Research Scientist,No,0,0.0227,Low
+1728,Research & Development,Manufacturing Director,No,0,0.0225,Low
+1228,Research & Development,Manufacturing Director,No,0,0.0224,Low
+1115,Research & Development,Research Scientist,No,0,0.0223,Low
+441,Research & Development,Research Scientist,No,0,0.0219,Low
+2022,Research & Development,Manager,No,0,0.0217,Low
+725,Research & Development,Manufacturing Director,No,0,0.0205,Low
+469,Sales,Sales Executive,No,0,0.0205,Low
+28,Research & Development,Research Director,No,0,0.0205,Low
+1774,Sales,Sales Executive,Yes,0,0.0205,Low
+1608,Research & Development,Research Director,Yes,0,0.0201,Low
+1422,Research & Development,Research Director,No,0,0.0187,Low
+1662,Research & Development,Manufacturing Director,No,0,0.0186,Low
+1336,Research & Development,Manager,No,0,0.0185,Low
+1693,Research & Development,Laboratory Technician,No,0,0.0185,Low
+361,Sales,Sales Executive,No,0,0.0183,Low
+1449,Research & Development,Laboratory Technician,No,0,0.0178,Low
+1117,Sales,Sales Executive,No,0,0.0178,Low
+851,Sales,Manager,No,0,0.0177,Low
+1572,Research & Development,Manufacturing Director,No,1,0.0176,Low
+447,Research & Development,Research Director,No,0,0.0175,Low
+26,Research & Development,Manufacturing Director,No,0,0.0166,Low
+692,Research & Development,Healthcare Representative,No,0,0.0165,Low
+1245,Research & Development,Manufacturing Director,No,0,0.0165,Low
+724,Research & Development,Healthcare Representative,No,0,0.0164,Low
+1845,Sales,Sales Executive,No,0,0.0162,Low
+850,Research & Development,Research Scientist,No,0,0.0162,Low
+1472,Research & Development,Research Director,No,0,0.016,Low
+327,Sales,Manager,Yes,0,0.016,Low
+482,Research & Development,Healthcare Representative,No,0,0.016,Low
+612,Research & Development,Research Director,No,0,0.0149,Low
+258,Research & Development,Healthcare Representative,No,0,0.0147,Low
+807,Research & Development,Healthcare Representative,No,0,0.0146,Low
+634,Research & Development,Healthcare Representative,No,0,0.0145,Low
+1635,Research & Development,Manufacturing Director,No,0,0.0144,Low
+1368,Research & Development,Laboratory Technician,No,0,0.0142,Low
+564,Research & Development,Research Director,No,0,0.0136,Low
+1970,Research & Development,Healthcare Representative,No,0,0.0134,Low
+148,Human Resources,Manager,Yes,0,0.0133,Low
+1045,Sales,Manager,No,0,0.0133,Low
+1821,Research & Development,Healthcare Representative,No,1,0.0132,Low
+1676,Sales,Manager,No,0,0.0131,Low
+1015,Research & Development,Research Director,Yes,0,0.0131,Low
+984,Sales,Sales Executive,No,0,0.0129,Low
+1304,Sales,Sales Executive,No,0,0.0129,Low
+1263,Research & Development,Research Director,No,0,0.0126,Low
+46,Research & Development,Research Scientist,No,0,0.0121,Low
+1408,Human Resources,Manager,No,0,0.0117,Low
+1666,Research & Development,Research Director,No,0,0.0116,Low
+550,Research & Development,Manufacturing Director,No,0,0.0114,Low
+438,Sales,Sales Executive,No,0,0.0114,Low
+1116,Research & Development,Manager,No,0,0.0108,Low
+901,Research & Development,Research Director,No,0,0.0107,Low
+976,Research & Development,Manager,No,0,0.0103,Low
+1344,Research & Development,Healthcare Representative,No,0,0.0101,Low
+1397,Research & Development,Healthcare Representative,No,0,0.01,Low
+385,Research & Development,Research Director,No,0,0.0096,Low
+1121,Research & Development,Manufacturing Director,No,0,0.0096,Low
+1822,Research & Development,Healthcare Representative,No,0,0.0095,Low
+1423,Research & Development,Research Director,Yes,0,0.009,Low
+1697,Research & Development,Healthcare Representative,No,0,0.0089,Low
+369,Research & Development,Healthcare Representative,No,0,0.0087,Low
+380,Research & Development,Research Director,Yes,0,0.0086,Low
+815,Research & Development,Research Director,No,0,0.0077,Low
+1668,Research & Development,Research Scientist,No,0,0.0075,Low
+771,Research & Development,Healthcare Representative,No,0,0.0073,Low
+254,Research & Development,Research Director,No,0,0.0067,Low
+262,Research & Development,Research Scientist,No,0,0.0062,Low
+950,Research & Development,Research Director,No,0,0.0062,Low
+546,Research & Development,Manager,No,0,0.0061,Low
+581,Research & Development,Manufacturing Director,No,0,0.0061,Low
+817,Research & Development,Research Director,No,0,0.0061,Low
+1040,Sales,Sales Executive,No,0,0.006,Low
+999,Research & Development,Research Director,No,0,0.006,Low
+1653,Research & Development,Manufacturing Director,No,0,0.0057,Low
+308,Research & Development,Manufacturing Director,No,0,0.0055,Low
+1857,Research & Development,Manufacturing Director,No,0,0.0053,Low
+1443,Research & Development,Research Director,No,0,0.0051,Low
+275,Research & Development,Manufacturing Director,Yes,0,0.005,Low
+1215,Research & Development,Manager,No,0,0.0049,Low
+1264,Research & Development,Research Director,No,0,0.0049,Low
+1484,Research & Development,Healthcare Representative,No,0,0.0047,Low
+352,Research & Development,Research Director,No,0,0.0046,Low
+727,Research & Development,Research Director,No,0,0.0045,Low
+1520,Research & Development,Manager,No,0,0.0044,Low
+1955,Research & Development,Healthcare Representative,No,0,0.0044,Low
+1625,Human Resources,Manager,No,0,0.0041,Low
+1069,Research & Development,Research Director,No,0,0.004,Low
+139,Research & Development,Healthcare Representative,No,0,0.0039,Low
+2026,Research & Development,Healthcare Representative,No,0,0.0036,Low
+417,Research & Development,Healthcare Representative,No,0,0.0035,Low
+270,Research & Development,Manufacturing Director,No,0,0.0034,Low
+1665,Research & Development,Manager,No,0,0.0029,Low
+208,Research & Development,Manufacturing Director,No,0,0.0028,Low
+1255,Research & Development,Research Director,No,0,0.0026,Low
+1979,Research & Development,Research Director,No,0,0.0025,Low
+997,Research & Development,Research Director,No,0,0.0025,Low
+558,Sales,Manager,No,0,0.0023,Low
+32,Research & Development,Manager,No,0,0.0021,Low
+1630,Research & Development,Healthcare Representative,No,0,0.0021,Low
+140,Human Resources,Manager,No,0,0.002,Low
+1201,Research & Development,Manager,No,0,0.0019,Low
+730,Research & Development,Research Director,No,0,0.0019,Low
+1804,Research & Development,Manufacturing Director,No,0,0.0017,Low
+1656,Research & Development,Research Director,No,0,0.0016,Low
+1035,Research & Development,Research Director,No,0,0.0014,Low
+323,Sales,Manager,No,0,0.0012,Low
+2000,Research & Development,Research Director,No,0,0.001,Low
+1468,Research & Development,Research Director,No,0,0.0008,Low
+1250,Research & Development,Research Director,No,0,0.0007,Low
+1424,Research & Development,Research Director,No,0,0.0002,Low

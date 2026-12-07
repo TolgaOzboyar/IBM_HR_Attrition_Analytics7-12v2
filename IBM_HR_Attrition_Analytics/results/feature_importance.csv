@@ -1,0 +1,45 @@
+feature,impurity_importance,permutation_auc_drop
+OverTime_Yes,0.0459,0.0801
+JobSatisfaction,0.0254,0.021
+StockOptionLevel,0.0347,0.0161
+EnvironmentSatisfaction,0.0266,0.0111
+JobLevel,0.0264,0.0093
+JobInvolvement,0.0208,0.0073
+DistanceFromHome,0.0428,0.006
+MonthlyIncome,0.0755,0.0059
+MaritalStatus_Single,0.0137,0.004
+BusinessTravel_Travel_Rarely,0.0059,0.0014
+YearsSinceLastPromotion,0.0242,0.0013
+MaritalStatus_Married,0.0078,0.0013
+JobRole_Manufacturing Director,0.0045,0.001
+BusinessTravel_Travel_Frequently,0.0126,0.0009
+PerformanceRating,0.0051,0.0007
+EducationField_Technical Degree,0.0048,0.0001
+Gender_Male,0.0089,-0.0002
+Age,0.0612,-0.0002
+JobRole_Research Director,0.0025,-0.0003
+EducationField_Medical,0.0089,-0.0006
+EducationField_Marketing,0.0056,-0.0008
+WorkLifeBalance,0.0212,-0.0008
+JobRole_Manager,0.0034,-0.0009
+TrainingTimesLastYear,0.0218,-0.0009
+JobRole_Human Resources,0.002,-0.0011
+JobRole_Laboratory Technician,0.009,-0.0012
+EducationField_Other,0.0029,-0.0014
+PercentSalaryHike,0.0306,-0.0016
+JobRole_Sales Representative,0.0054,-0.0017
+YearsInCurrentRole,0.0313,-0.0017
+RelationshipSatisfaction,0.022,-0.0019
+JobRole_Research Scientist,0.0096,-0.0027
+EducationField_Life Sciences,0.0081,-0.0028
+JobRole_Sales Executive,0.0093,-0.0031
+Education,0.0209,-0.0043
+HourlyRate,0.0431,-0.0043
+NumCompaniesWorked,0.0356,-0.0044
+Department_Research & Development,0.0095,-0.0048
+Department_Sales,0.0107,-0.005
+DailyRate,0.0503,-0.0053
+MonthlyRate,0.0458,-0.0058
+YearsAtCompany,0.0493,-0.0066
+YearsWithCurrManager,0.0426,-0.0092
+TotalWorkingYears,0.0519,-0.011
